@@ -5,67 +5,67 @@
             "id": "85",
             "code": "en",
             "name": "English",
-            "sha256": "9897118907c62dc341e898662619f9b1bc6c67d81bb7fa77ab3b21aa67b15e21"
+            "sha256": "931f04ca71e69944a5a93a4a76b6f2a3efaaa26baee64d98d27f96338dcfaa76"
         },
         {
             "id": "265",
             "code": "de",
             "name": "German",
-            "sha256": "654fddd220c0fc64da308e54817fc1eca6426901642b48cc413c66a2a676e43e"
+            "sha256": "0b2e39a942cd6c64d9cabcdcea206838dc8c2a4ae7f1e49a47c771a3aa96d16a"
         },
         {
             "id": "458",
             "code": "es",
             "name": "Spanish",
-            "sha256": "cf34d9185d5482577cadd3272e3e8df99d428cc54cd06de99614127a4bd35166"
+            "sha256": "0a4e4a7cd49268e55ac888461d611a6bad7a3f2bdfba169316c2cae1a8f466ea"
         },
         {
             "id": "521",
             "code": "fr",
             "name": "French",
-            "sha256": "8464f972c3ff969b49eab65d621742d3ca16b4945351c0cee95fa9672abbd04a"
+            "sha256": "49c29e9bf25ae2fe691fbb650f9dba9e88c05791469adf69e41bb2be7e50634d"
         },
         {
             "id": "685",
             "code": "id",
             "name": "Indonesian",
-            "sha256": "b55ab4d1ad2f27bfe6961861968da61b80718a3a6c9744402f0884af4f794559"
+            "sha256": "4c12722e1d7b58ae3b6c7ed0f75744ab17c7cce810e557b07922839ed2efcb10"
         },
         {
             "id": "717",
             "code": "ja",
             "name": "Japanese",
-            "sha256": "f9bfeb3482908b04b7ecb0712dcd71c1617bcc462e1b0bfebc42954e23626d09"
+            "sha256": "5eb09ed2c13697977d0839bdc44020c49ce07c7ffa1b0cda14c7d7ca73a9774c"
         },
         {
             "id": "777",
             "code": "ko",
             "name": "Korean",
-            "sha256": "1a359dba3a27694118e2f34e4ff0e8ac69e5e14861688075f29ecd2a6ec3047c"
+            "sha256": "18f66911f6bed4e70c589d19f9ff6c81eb24229200009b847fc2c4bd4031ce35"
         },
         {
             "id": "1441",
             "code": "zh-Hant-CN",
             "name": "Chinese (China, Traditional)",
-            "sha256": "9897118907c62dc341e898662619f9b1bc6c67d81bb7fa77ab3b21aa67b15e21"
+            "sha256": "931f04ca71e69944a5a93a4a76b6f2a3efaaa26baee64d98d27f96338dcfaa76"
         },
         {
             "id": "1466",
             "code": "zh-Hans-CN",
             "name": "Chinese (China, Simplified)",
-            "sha256": "9897118907c62dc341e898662619f9b1bc6c67d81bb7fa77ab3b21aa67b15e21"
+            "sha256": "931f04ca71e69944a5a93a4a76b6f2a3efaaa26baee64d98d27f96338dcfaa76"
         },
         {
             "id": "1467",
             "code": "zh-Hant-HK",
             "name": "Chinese (Hong Kong SAR China, Traditional)",
-            "sha256": "9897118907c62dc341e898662619f9b1bc6c67d81bb7fa77ab3b21aa67b15e21"
+            "sha256": "931f04ca71e69944a5a93a4a76b6f2a3efaaa26baee64d98d27f96338dcfaa76"
         },
         {
             "id": "1470",
             "code": "zh-Hant-TW",
             "name": "Chinese (Taiwan, Traditional)",
-            "sha256": "9897118907c62dc341e898662619f9b1bc6c67d81bb7fa77ab3b21aa67b15e21"
+            "sha256": "931f04ca71e69944a5a93a4a76b6f2a3efaaa26baee64d98d27f96338dcfaa76"
         }
     ],
     "message": "OK"

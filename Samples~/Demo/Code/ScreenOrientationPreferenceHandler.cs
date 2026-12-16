@@ -9,13 +9,19 @@ namespace TyrAds.Demo
 {
     public class ScreenOrientationPreferenceHandler : MonoBehaviour
     {
-        private readonly List<ScreenOrientationPreference> _screenOrientationPreferences = Enum.GetValues(typeof(ScreenOrientationPreference))
+        private readonly List<ScreenOrientationPreference> _screenOrientationPreferences = Enum
+            .GetValues(typeof(ScreenOrientationPreference))
             .Cast<ScreenOrientationPreference>()
             .ToList();
-        
+
         [SerializeField] private Dropdown screenOrientationDropdown;
-        
-        public ScreenOrientationPreference?  OrientationPreference { get; private set; }
+
+        public ScreenOrientationPreference? OrientationPreference { get; private set; }
+
+        private void OnDestroy()
+        {
+            screenOrientationDropdown.onValueChanged.RemoveListener(OnScreenOrientationPreferenceChanged);
+        }
 
         public void SetupScreenOrientationDropdown()
         {
@@ -23,11 +29,6 @@ namespace TyrAds.Demo
             List<string> preferences = _screenOrientationPreferences.Select(value => value.ToString()).ToList();
             screenOrientationDropdown.AddOptions(preferences);
             screenOrientationDropdown.onValueChanged.AddListener(OnScreenOrientationPreferenceChanged);
-        }
-
-        private void OnDestroy()
-        {
-            screenOrientationDropdown.onValueChanged.RemoveListener(OnScreenOrientationPreferenceChanged);
         }
 
         private void OnScreenOrientationPreferenceChanged(int index)
@@ -38,11 +39,10 @@ namespace TyrAds.Demo
             }
 
             ScreenOrientationPreference selectedPreference = _screenOrientationPreferences[index];
-            
-            OrientationPreference = selectedPreference == ScreenOrientationPreference.None 
-                ? null 
+
+            OrientationPreference = selectedPreference == ScreenOrientationPreference.None
+                ? null
                 : selectedPreference;
         }
     }
 }
-

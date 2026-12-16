@@ -174,8 +174,8 @@
             "key": [
                 "offers.empty.noOffers"
             ],
-            "value": "",
-            "vid": -6788836808258694000
+            "value": "Belum ada penawaran yang tersedia!",
+            "vid": -6484958287847009000
         },
         {
             "id": "_a6875933646692502501",
@@ -384,14 +384,6 @@
             ],
             "value": "Penawaran Aktif",
             "vid": -6875928228391545000
-        },
-        {
-            "id": "_a6875933646625393563",
-            "key": [
-                "activeOffers.empty.noOffers"
-            ],
-            "value": "",
-            "vid": -6785365856074007000
         },
         {
             "id": "_a6875933646625393561",
@@ -1830,8 +1822,8 @@
             "key": [
                 "offerDetails.description.overallEarning"
             ],
-            "value": "Ini adalah potensi penghasilan maksimum yang bisa kamu terima. Nilainya berubah secara dinamis selama event spesial seperti Limited Time Offers, Speed Run Challenges, dan lainnya.",
-            "vid": -6522102011601206000
+            "value": "Ini adalah potensi penghasilan maksimum yang bisa kamu terima. Nilainya berubah secara dinamis selama event spesial seperti Mini Challenges, Speed Run Challenges, dan lainnya.",
+            "vid": -6454035121658434000
         },
         {
             "id": "_a6522141285654582329",
@@ -1854,16 +1846,16 @@
             "key": [
                 "offerDetails.description.speedRunPendingRewardTip"
             ],
-            "value": "Selesaikan Lebih Cepat dengan Hadiah Cashback",
-            "vid": -6522094758810729000
+            "value": "Tips: selesaikan lebih cepat dengan <icon></icon> Hadiah Cashback",
+            "vid": -6405128297584793000
         },
         {
             "id": "_a6522140552690251681",
             "key": [
                 "offerDetails.description.speedRunApprovedRewardTip"
             ],
-            "value": "Ditingkatkan dengan Hadiah Cashback!",
-            "vid": -6522092911570817000
+            "value": "<icon></icon> Ditingkatkan oleh Hadiah Cashback!",
+            "vid": -6405121598509552000
         },
         {
             "id": "_a6522140442833041294",
@@ -1880,6 +1872,326 @@
             ],
             "value": "Penawaran Ditangguhkan",
             "vid": -6522089613909670000
+        },
+        {
+            "id": "_a6485038252285086212",
+            "key": [
+                "shared.button.okay"
+            ],
+            "value": "Oke",
+            "vid": -6484991944620030000
+        },
+        {
+            "id": "_a6485037888420825594",
+            "key": [
+                "shared.label.goal"
+            ],
+            "value": "Tujuan",
+            "vid": -6484993957550406000
+        },
+        {
+            "id": "_a6485037667701016009",
+            "key": [
+                "shared.toast.fileDeleted"
+            ],
+            "value": "File telah dihapus.",
+            "vid": -6484997675582799000
+        },
+        {
+            "id": "_a6485037486238647740",
+            "key": [
+                "support.button.changeFile"
+            ],
+            "value": "Ubah File",
+            "vid": -6484999232372983000
+        },
+        {
+            "id": "_a6485037395707546095",
+            "key": [
+                "support.button.example"
+            ],
+            "value": "Contoh",
+            "vid": -6485000654478163000
+        },
+        {
+            "id": "_a6485036881250994642",
+            "key": [
+                "support.description.screenshots"
+            ],
+            "value": "Pastikan tangkapan layar Anda sudah benar",
+            "vid": -6485002760018771000
+        },
+        {
+            "id": "_a6485036802733623754",
+            "key": [
+                "support.input.gamePlayerID"
+            ],
+            "value": "Masukkan ID Pemain Game",
+            "vid": -6485004692351401000
+        },
+        {
+            "id": "_a6485036732807431560",
+            "key": [
+                "support.input.orderID"
+            ],
+            "value": "Masukkan ID Pesanan",
+            "vid": -6485006528718356000
+        },
+        {
+            "id": "_a6485036625633331644",
+            "key": [
+                "support.modal.deleteFile.cancelButton"
+            ],
+            "value": "Tidak",
+            "vid": -6485008130875376000
+        },
+        {
+            "id": "_a6485036539130005943",
+            "key": [
+                "support.modal.deleteFile.okButton"
+            ],
+            "value": "Ya, Hapus File",
+            "vid": -6485009683908706000
+        },
+        {
+            "id": "_a6485036447794842029",
+            "key": [
+                "support.modal.deleteFile.subtitle"
+            ],
+            "value": "Apakah Anda yakin ingin menghapus file ini?",
+            "vid": -6485011296601817000
+        },
+        {
+            "id": "_a6485036355655615859",
+            "key": [
+                "support.modal.deleteFile.title"
+            ],
+            "value": "Hapus File?",
+            "vid": -6485013581390201000
+        },
+        {
+            "id": "_a6485036232643824032",
+            "key": [
+                "support.modal.gamePlayerID.subtitleV2"
+            ],
+            "value": "ID Pemain Game Anda biasanya dapat ditemukan di profil game, halaman akun, atau menu pengaturan. Pastikan ID dimasukkan dengan benar",
+            "vid": -6485021900741853000
+        },
+        {
+            "id": "_a6485036032525191574",
+            "key": [
+                "support.modal.orderID.subtitle"
+            ],
+            "value": "ID Pesanan Anda biasanya dapat ditemukan di struk pembelian, riwayat transaksi, atau kotak masuk e-mail Anda setelah menyelesaikan pembayaran.",
+            "vid": -6485023791265662000
+        },
+        {
+            "id": "_a6485035946894281105",
+            "key": [
+                "support.modal.screenshotExample.title"
+            ],
+            "value": "Contoh Tangkapan Layar",
+            "vid": -6485026469446206000
+        },
+        {
+            "id": "_a6485035815562234250",
+            "key": [
+                "support.page.titleV2"
+            ],
+            "value": "Tiket Dukungan",
+            "vid": -6485028410838533000
+        },
+        {
+            "id": "_a6485035720871627140",
+            "key": [
+                "support.status.haveCompletedThisLevelV2"
+            ],
+            "value": "Level selesai",
+            "vid": -6485030385382639000
+        },
+        {
+            "id": "_a6485035644837284223",
+            "key": [
+                "support.subtitle.selectTaskV2"
+            ],
+            "value": "Pilih satu tugas yang menurut kamu sudah selesai tetapi belum menerima hadiah.",
+            "vid": -6485032587290331000
+        },
+        {
+            "id": "_a6484961366196467664",
+            "key": [
+                "activeOffers.empty.noOffers"
+            ],
+            "value": "Belum ada penawaran yang tersedia, mulai bermain untuk mendapatkan hadiah!",
+            "vid": -6484955984939232000
+        },
+        {
+            "id": "_a6453762799189907360",
+            "key": [
+                "offerDetails.description.ltoTip"
+            ],
+            "value": "Penawaran Ini Hanya untuk Anda!",
+            "vid": -6453721907276039000
+        },
+        {
+            "id": "_a6453762208162142088",
+            "key": [
+                "shared.section.miniChallenges"
+            ],
+            "value": "Tantangan Mini",
+            "vid": -6453728633597479000
+        },
+        {
+            "id": "_a6453761768397756251",
+            "key": [
+                "offers.modal.miniChallenges.title"
+            ],
+            "value": "Tantangan Mini - Klaim Sebelum Waktu Habis",
+            "vid": -6453726429742384000
+        },
+        {
+            "id": "_a6422405885864776177",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseAge"
+            ],
+            "value": "Pilih usia kamu",
+            "vid": -6421271644861702000
+        },
+        {
+            "id": "_a6422405737218642411",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseGender"
+            ],
+            "value": "Pilih jenis kelamin kamu",
+            "vid": -6421271519772026000
+        },
+        {
+            "id": "_a6422405607161663964",
+            "key": [
+                "experiments.onboardingCopy.treatment.title"
+            ],
+            "value": "Mari sesuaikan rekomendasi penawaran kamu.",
+            "vid": -6421271771564484000
+        },
+        {
+            "id": "_a6421555592397428026",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expired"
+            ],
+            "value": "Maaf, penawaran ini sudah tidak tersedia lagi. Kamu dapat menjelajahi penawaran lain untuk terus mendapatkan hadiah.",
+            "vid": -6421271104366911000
+        },
+        {
+            "id": "_a6421555379393893685",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expiring"
+            ],
+            "value": "Penawaran ini akan segera berakhir. Cobalah untuk menyelesaikan task kamu sebelum penawaran berakhir.",
+            "vid": -6421269245452624000
+        },
+        {
+            "id": "_a6421554721190155565",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.oldUser"
+            ],
+            "value": "Kamu pernah memainkan aplikasi ini sebelumnya, sehingga tidak dapat memperoleh hadiah. Silakan pilih penawaran baru.",
+            "vid": -6421268711467393000
+        },
+        {
+            "id": "_a6421554495100392743",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.overcap"
+            ],
+            "value": "Maaf, penawaran ini sudah tidak tersedia lagi. Kamu dapat menjelajahi penawaran lain untuk terus mendapatkan hadiah.",
+            "vid": -6421270717350093000
+        },
+        {
+            "id": "_a6421554377391445280",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.retry"
+            ],
+            "value": "Percobaan sebelumnya belum berhasil. Silakan coba lagi dan buka aplikasi segera setelah berhasil.",
+            "vid": -6421270007875183000
+        },
+        {
+            "id": "_a6412236652873586389",
+            "key": [
+                "shared.time.label.countdown"
+            ],
+            "value": "{time} tersisa",
+            "vid": -6412209754367095000
+        },
+        {
+            "id": "_a6400526740356620130",
+            "key": [
+                "tryReward.offers.label.allDeals"
+            ],
+            "value": "Semua Penawaran",
+            "vid": -6400523162179101000
+        },
+        {
+            "id": "_a6400526558894251867",
+            "key": [
+                "tryReward.offers.label.deals"
+            ],
+            "value": "Penawaran",
+            "vid": -6400507948061490000
+        },
+        {
+            "id": "_a6400526424475197270",
+            "key": [
+                "tryReward.offers.label.games"
+            ],
+            "value": "Game",
+            "vid": -6400506479987981000
+        },
+        {
+            "id": "_a6400526270661680969",
+            "key": [
+                "tryReward.offers.section.topEarnings"
+            ],
+            "value": "Penghasilan Teratas",
+            "vid": -6400505054461492000
+        },
+        {
+            "id": "_a6400526122216873796",
+            "key": [
+                "tryReward.offers.section.exploreDeals"
+            ],
+            "value": "Jelajahi Penawaran Lainnya",
+            "vid": -6400503495052819000
+        },
+        {
+            "id": "_a6400525958941007679",
+            "key": [
+                "tryReward.offers.empty.title"
+            ],
+            "value": "Belum ada penawaran tersedia",
+            "vid": -6400501881285967000
+        },
+        {
+            "id": "_a6400525813985861424",
+            "key": [
+                "tryReward.offers.empty.subtitle"
+            ],
+            "value": "Silakan coba lagi nanti",
+            "vid": -6400499594081664000
+        },
+        {
+            "id": "_a6400525662051393308",
+            "key": [
+                "tryReward.shared.cta.continueMyOffers"
+            ],
+            "value": "Lanjutkan Penawaran Saya",
+            "vid": -6400497922466971000
+        },
+        {
+            "id": "_a6400525482065420040",
+            "key": [
+                "tryReward.shared.cta.playAndEarn"
+            ],
+            "value": "Main dan Dapatkan <b>{amount}</b>",
+            "vid": -6400495889336826000
         }
     ],
     "message": "OK"

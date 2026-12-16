@@ -56,7 +56,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 3916019025404083}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1770336727, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: 5f8ce4ab939e433ba3381042ae2818ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
@@ -90,7 +90,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 3916019025404083}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -370250404, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: f7278b4445b9417e81e5db346e743b13, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   key: initialization.intro.label.iHaveRead
@@ -187,7 +187,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 70400378700817012}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 414440339, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: d58a7eb86117148b2adeb117e740c5c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   key: initialization.intro.cta.accept
@@ -386,7 +386,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 975272719607895945}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1975242301, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: 3ccb1a16d37e46bcbcfadda7dd79cf78, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   portrait:
@@ -697,7 +697,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4451424235986579137}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -2108849272, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: b97395dad7f2d4149a383a1dbc8fe3cc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   acceptButton: {fileID: 4451424236038211476}
@@ -1125,7 +1125,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4451424236557218787}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 414440339, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: d58a7eb86117148b2adeb117e740c5c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   key: initialization.intro.cta.reject
@@ -1357,7 +1357,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4451424236951015496}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -751930811, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: c1c3d5ea63c246f7815d5f8c62817f55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   key: initialization.legal.explanation
@@ -1452,7 +1452,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4451424237480769883}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 414440339, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: d58a7eb86117148b2adeb117e740c5c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   key: initialization.intro.title
@@ -1465,7 +1465,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4451424237480769883}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1975242301, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: 3ccb1a16d37e46bcbcfadda7dd79cf78, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   portrait:
@@ -1696,7 +1696,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4451424237845561752}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 414440339, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: d58a7eb86117148b2adeb117e740c5c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   key: initialization.intro.subtitle
@@ -1830,7 +1830,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 4969013808117420277}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1975242301, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: 3ccb1a16d37e46bcbcfadda7dd79cf78, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   portrait:
@@ -1931,7 +1931,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 6362167831440792898}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 1975242301, guid: c584d55827b224073b277c886ebb17ee, type: 3}
+  m_Script: {fileID: 11500000, guid: 3ccb1a16d37e46bcbcfadda7dd79cf78, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   portrait:

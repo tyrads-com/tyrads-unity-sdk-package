@@ -10,7 +10,7 @@ namespace TyrAds.Demo
         [SerializeField] private RectTransform arrowRect;
 
         private bool _isExpanded;
-        
+
         private void Awake()
         {
             panelVisibilityToggle.onClick.AddListener(OnToggleUserInfo);
@@ -20,12 +20,12 @@ namespace TyrAds.Demo
         {
             panelVisibilityToggle.onClick.RemoveListener(OnToggleUserInfo);
         }
-        
+
         private void OnToggleUserInfo()
         {
             _isExpanded = !_isExpanded;
             container.SetActive(_isExpanded);
-            
+
             if (arrowRect == null)
             {
                 return;

@@ -1,0 +1,17 @@
+{
+  "name": "TyrAds.SDK.Android",
+  "rootNamespace": "TyrAds.Android",
+  "references": [
+    "TyrAds.SDK.Core"
+  ],
+  "includePlatforms": [
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

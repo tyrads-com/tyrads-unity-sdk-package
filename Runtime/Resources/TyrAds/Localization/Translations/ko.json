@@ -386,14 +386,6 @@
             "vid": -6850479831109825000
         },
         {
-            "id": "_a6875933646625393563",
-            "key": [
-                "activeOffers.empty.noOffers"
-            ],
-            "value": "",
-            "vid": -6785365537037196000
-        },
-        {
             "id": "_a6875933646625393561",
             "key": [
                 "activeOffers.cta.startPlaying"
@@ -1398,8 +1390,8 @@
             "key": [
                 "shared.subtitle.verifying"
             ],
-            "value": "",
-            "vid": -6752969867484931000
+            "value": "게임을 확인하는 중입니다. 몇 초 정도 소요될 수 있습니다.",
+            "vid": -6484964102226096000
         },
         {
             "id": "_a6753049745824810749",
@@ -1790,16 +1782,16 @@
             "key": [
                 "offerDetails.description.speedRunPendingRewardTip"
             ],
-            "value": "캐시백 리워드로 더 빠르게 완료하세요",
-            "vid": -6522094490375273000
+            "value": "팁: <icon></icon> 캐시백 리워드로 더 빠르게 완료하세요",
+            "vid": -6405127946134451000
         },
         {
             "id": "_a6522140552690251681",
             "key": [
                 "offerDetails.description.speedRunApprovedRewardTip"
             ],
-            "value": "캐시백 리워드로 부스트됨!",
-            "vid": -6522092652799037000
+            "value": "<icon></icon> 캐시백 리워드로 부스트 완료!",
+            "vid": -6405125567326549000
         },
         {
             "id": "_a6522140442833041294",
@@ -1816,6 +1808,326 @@
             ],
             "value": "오퍼 일시 중지됨",
             "vid": -6522089402516748000
+        },
+        {
+            "id": "_a6485038252285086212",
+            "key": [
+                "shared.button.okay"
+            ],
+            "value": "확인",
+            "vid": -6484991742421023000
+        },
+        {
+            "id": "_a6485037888420825594",
+            "key": [
+                "shared.label.goal"
+            ],
+            "value": "목표",
+            "vid": -6484993767766538000
+        },
+        {
+            "id": "_a6485037667701016009",
+            "key": [
+                "shared.toast.fileDeleted"
+            ],
+            "value": "파일이 삭제되었습니다.",
+            "vid": -6484997462108259000
+        },
+        {
+            "id": "_a6485037486238647740",
+            "key": [
+                "support.button.changeFile"
+            ],
+            "value": "파일 변경",
+            "vid": -6484999025276272000
+        },
+        {
+            "id": "_a6485037395707546095",
+            "key": [
+                "support.button.example"
+            ],
+            "value": "예시",
+            "vid": -6485000468249822000
+        },
+        {
+            "id": "_a6485036881250994642",
+            "key": [
+                "support.description.screenshots"
+            ],
+            "value": "스크린샷이 올바른지 확인해 주세요",
+            "vid": -6485002423400709000
+        },
+        {
+            "id": "_a6485036802733623754",
+            "key": [
+                "support.input.gamePlayerID"
+            ],
+            "value": "게임 플레이어 ID 입력",
+            "vid": -6485004476326725000
+        },
+        {
+            "id": "_a6485036732807431560",
+            "key": [
+                "support.input.orderID"
+            ],
+            "value": "주문 ID 입력",
+            "vid": -6485006321216505000
+        },
+        {
+            "id": "_a6485036625633331644",
+            "key": [
+                "support.modal.deleteFile.cancelButton"
+            ],
+            "value": "아니요",
+            "vid": -6485007932770009000
+        },
+        {
+            "id": "_a6485036539130005943",
+            "key": [
+                "support.modal.deleteFile.okButton"
+            ],
+            "value": "예, 파일 삭제",
+            "vid": -6485009479830651000
+        },
+        {
+            "id": "_a6485036447794842029",
+            "key": [
+                "support.modal.deleteFile.subtitle"
+            ],
+            "value": "이 파일을 삭제하시겠습니까?",
+            "vid": -6485011085879984000
+        },
+        {
+            "id": "_a6485036355655615859",
+            "key": [
+                "support.modal.deleteFile.title"
+            ],
+            "value": "파일을 삭제하시겠습니까?",
+            "vid": -6485013310203281000
+        },
+        {
+            "id": "_a6485036232643824032",
+            "key": [
+                "support.modal.gamePlayerID.subtitleV2"
+            ],
+            "value": "게임 플레이어 ID는 보통 게임 프로필, 계정 페이지 또는 설정 메뉴에서 확인하실 수 있습니다. ID가 올바르게 입력되었는지 확인해 주세요",
+            "vid": -6485015150261223000
+        },
+        {
+            "id": "_a6485036032525191574",
+            "key": [
+                "support.modal.orderID.subtitle"
+            ],
+            "value": "주문 ID는 보통 구매 영수증, 거래 내역 또는 결제 완료 후 받은 이메일 받은편지함에서 확인하실 수 있습니다.",
+            "vid": -6485023573027636000
+        },
+        {
+            "id": "_a6485035946894281105",
+            "key": [
+                "support.modal.screenshotExample.title"
+            ],
+            "value": "스크린샷 예시",
+            "vid": -6485026264965498000
+        },
+        {
+            "id": "_a6485035815562234250",
+            "key": [
+                "support.page.titleV2"
+            ],
+            "value": "지원 티켓",
+            "vid": -6485028154952435000
+        },
+        {
+            "id": "_a6485035720871627140",
+            "key": [
+                "support.status.haveCompletedThisLevelV2"
+            ],
+            "value": "레벨 완료",
+            "vid": -6485030100035749000
+        },
+        {
+            "id": "_a6485035644837284223",
+            "key": [
+                "support.subtitle.selectTaskV2"
+            ],
+            "value": "완료했다고 생각하지만 보상을 받지 못한 작업을 하나 선택해 주세요.",
+            "vid": -6485032039413565000
+        },
+        {
+            "id": "_a6484961366196467664",
+            "key": [
+                "activeOffers.empty.noOffers"
+            ],
+            "value": "아직 이용 가능한 오퍼가 없습니다. 지금 플레이를 시작하고 보상을 받아보세요!",
+            "vid": -6484955764285287000
+        },
+        {
+            "id": "_a6453762799189907360",
+            "key": [
+                "offerDetails.description.ltoTip"
+            ],
+            "value": "이 혜택은 당신만을 위한 것입니다!",
+            "vid": -6453721560994301000
+        },
+        {
+            "id": "_a6453762208162142088",
+            "key": [
+                "shared.section.miniChallenges"
+            ],
+            "value": "미니 챌린지",
+            "vid": -6453728758755510000
+        },
+        {
+            "id": "_a6453761768397756251",
+            "key": [
+                "offers.modal.miniChallenges.title"
+            ],
+            "value": "미니 챌린지 - 시간 종료 전에 받으세요",
+            "vid": -6453726265795429000
+        },
+        {
+            "id": "_a6422405885864776177",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseAge"
+            ],
+            "value": "나이를 선택하세요",
+            "vid": -6420373773829624000
+        },
+        {
+            "id": "_a6422405737218642411",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseGender"
+            ],
+            "value": "성별을 선택해 주세요",
+            "vid": -6420373433386357000
+        },
+        {
+            "id": "_a6422405607161663964",
+            "key": [
+                "experiments.onboardingCopy.treatment.title"
+            ],
+            "value": "맞춤형 오퍼 추천을 받아보세요.",
+            "vid": -6420374188428186000
+        },
+        {
+            "id": "_a6421555592397428026",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expired"
+            ],
+            "value": "죄송합니다. 이 오퍼는 더 이상 이용하실 수 없습니다. 다른 오퍼를 살펴보시고 계속해서 보상을 획득해 보세요.",
+            "vid": -6420371001024215000
+        },
+        {
+            "id": "_a6421555379393893685",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expiring"
+            ],
+            "value": "이 오퍼는 곧 종료됩니다. 오퍼가 끝나기 전에 미션을 완료해 보세요.",
+            "vid": -6420370027341707000
+        },
+        {
+            "id": "_a6421554721190155565",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.oldUser"
+            ],
+            "value": "이 앱은 이전에 플레이한 적이 있으므로 보상을 받을 수 없습니다. 새로운 제안을 선택해 주세요.",
+            "vid": -6420369807358851000
+        },
+        {
+            "id": "_a6421554495100392743",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.overcap"
+            ],
+            "value": "죄송합니다. 이 오퍼는 더 이상 이용하실 수 없습니다. 다른 오퍼를 살펴보시고 계속해서 보상을 획득해 보세요.",
+            "vid": -6420370917003917000
+        },
+        {
+            "id": "_a6421554377391445280",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.retry"
+            ],
+            "value": "이전 설정에 실패했습니다. 다시 시도해 주시고, 앱을 다운로드한 후 바로 실행해 주세요.",
+            "vid": -6420370398386616000
+        },
+        {
+            "id": "_a6412236652873586389",
+            "key": [
+                "shared.time.label.countdown"
+            ],
+            "value": "{time} 남음",
+            "vid": -6412208864637776000
+        },
+        {
+            "id": "_a6400526740356620130",
+            "key": [
+                "tryReward.offers.label.allDeals"
+            ],
+            "value": "전체 혜택",
+            "vid": -6400522953873187000
+        },
+        {
+            "id": "_a6400526558894251867",
+            "key": [
+                "tryReward.offers.label.deals"
+            ],
+            "value": "혜택",
+            "vid": -6400507732910472000
+        },
+        {
+            "id": "_a6400526424475197270",
+            "key": [
+                "tryReward.offers.label.games"
+            ],
+            "value": "게임",
+            "vid": -6400506278795607000
+        },
+        {
+            "id": "_a6400526270661680969",
+            "key": [
+                "tryReward.offers.section.topEarnings"
+            ],
+            "value": "최고 수익",
+            "vid": -6400504789584076000
+        },
+        {
+            "id": "_a6400526122216873796",
+            "key": [
+                "tryReward.offers.section.exploreDeals"
+            ],
+            "value": "다른 혜택 둘러보기",
+            "vid": -6400503281312356000
+        },
+        {
+            "id": "_a6400525958941007679",
+            "key": [
+                "tryReward.offers.empty.title"
+            ],
+            "value": "아직 이용 가능한 혜택이 없습니다",
+            "vid": -6400501477424823000
+        },
+        {
+            "id": "_a6400525813985861424",
+            "key": [
+                "tryReward.offers.empty.subtitle"
+            ],
+            "value": "나중에 다시 시도해 주세요",
+            "vid": -6400499334303251000
+        },
+        {
+            "id": "_a6400525662051393308",
+            "key": [
+                "tryReward.shared.cta.continueMyOffers"
+            ],
+            "value": "내 혜택 계속 보기",
+            "vid": -6400497703557856000
+        },
+        {
+            "id": "_a6400525482065420040",
+            "key": [
+                "tryReward.shared.cta.playAndEarn"
+            ],
+            "value": "플레이하고 <b>{amount}</b> 받기",
+            "vid": -6400495685862750000
         }
     ],
     "message": "OK"

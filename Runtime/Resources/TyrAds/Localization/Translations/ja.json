@@ -174,8 +174,8 @@
             "key": [
                 "offers.empty.noOffers"
             ],
-            "value": "",
-            "vid": -6788836272595742000
+            "value": "現在利用可能なオファーはありません！",
+            "vid": -6484958164232482000
         },
         {
             "id": "_a6875933646692502501",
@@ -384,14 +384,6 @@
             ],
             "value": "アクティブなオファー",
             "vid": -6874727319028303000
-        },
-        {
-            "id": "_a6875933646625393563",
-            "key": [
-                "activeOffers.empty.noOffers"
-            ],
-            "value": "",
-            "vid": -6785365719707524000
         },
         {
             "id": "_a6875933646625393561",
@@ -1798,16 +1790,16 @@
             "key": [
                 "offerDetails.description.speedRunPendingRewardTip"
             ],
-            "value": "キャッシュバックリワードでより早く完了",
-            "vid": -6522094600500919000
+            "value": "ヒント: <icon></icon> キャッシュバック特典でより早く達成",
+            "vid": -6405128127262496000
         },
         {
             "id": "_a6522140552690251681",
             "key": [
                 "offerDetails.description.speedRunApprovedRewardTip"
             ],
-            "value": "キャッシュバックリワードでブースト！",
-            "vid": -6522092771246182000
+            "value": "<icon></icon> キャッシュバック特典でブースト中！",
+            "vid": -6405125368550094000
         },
         {
             "id": "_a6522140442833041294",
@@ -1824,6 +1816,326 @@
             ],
             "value": "オファー停止中",
             "vid": -6522089507139467000
+        },
+        {
+            "id": "_a6485038252285086212",
+            "key": [
+                "shared.button.okay"
+            ],
+            "value": "はい",
+            "vid": -6484991841673789000
+        },
+        {
+            "id": "_a6485037888420825594",
+            "key": [
+                "shared.label.goal"
+            ],
+            "value": "目標",
+            "vid": -6484993852860578000
+        },
+        {
+            "id": "_a6485037667701016009",
+            "key": [
+                "shared.toast.fileDeleted"
+            ],
+            "value": "ファイルが削除されました。",
+            "vid": -6484997566262459000
+        },
+        {
+            "id": "_a6485037486238647740",
+            "key": [
+                "support.button.changeFile"
+            ],
+            "value": "ファイルを変更",
+            "vid": -6484999140367973000
+        },
+        {
+            "id": "_a6485037395707546095",
+            "key": [
+                "support.button.example"
+            ],
+            "value": "例",
+            "vid": -6485000557103201000
+        },
+        {
+            "id": "_a6485036881250994642",
+            "key": [
+                "support.description.screenshots"
+            ],
+            "value": "スクリーンショットが正しいことをご確認ください",
+            "vid": -6485002666601989000
+        },
+        {
+            "id": "_a6485036802733623754",
+            "key": [
+                "support.input.gamePlayerID"
+            ],
+            "value": "ゲームプレイヤーIDを入力",
+            "vid": -6485004577526892000
+        },
+        {
+            "id": "_a6485036732807431560",
+            "key": [
+                "support.input.orderID"
+            ],
+            "value": "注文IDを入力",
+            "vid": -6485006418457249000
+        },
+        {
+            "id": "_a6485036625633331644",
+            "key": [
+                "support.modal.deleteFile.cancelButton"
+            ],
+            "value": "いいえ",
+            "vid": -6485008028534358000
+        },
+        {
+            "id": "_a6485036539130005943",
+            "key": [
+                "support.modal.deleteFile.okButton"
+            ],
+            "value": "はい、削除する",
+            "vid": -6485009570696053000
+        },
+        {
+            "id": "_a6485036447794842029",
+            "key": [
+                "support.modal.deleteFile.subtitle"
+            ],
+            "value": "このファイルを削除してもよろしいですか？",
+            "vid": -6485011185268212000
+        },
+        {
+            "id": "_a6485036355655615859",
+            "key": [
+                "support.modal.deleteFile.title"
+            ],
+            "value": "ファイルを削除しますか？",
+            "vid": -6485013442340635000
+        },
+        {
+            "id": "_a6485036232643824032",
+            "key": [
+                "support.modal.gamePlayerID.subtitleV2"
+            ],
+            "value": "ゲームプレイヤーIDは通常、ゲームプロフィール、アカウントページ、または設定メニューでご確認いただけます。IDが正しく入力されていることをご確認ください",
+            "vid": -6485021784442192000
+        },
+        {
+            "id": "_a6485036032525191574",
+            "key": [
+                "support.modal.orderID.subtitle"
+            ],
+            "value": "ご注文IDは通常、購入時の領収書、取引履歴、またはお支払い完了後に届くメールの受信箱でご確認いただけます。",
+            "vid": -6485023678992532000
+        },
+        {
+            "id": "_a6485035946894281105",
+            "key": [
+                "support.modal.screenshotExample.title"
+            ],
+            "value": "スクリーンショットの例",
+            "vid": -6485026369655326000
+        },
+        {
+            "id": "_a6485035815562234250",
+            "key": [
+                "support.page.titleV2"
+            ],
+            "value": "サポートチケット",
+            "vid": -6485028314268878000
+        },
+        {
+            "id": "_a6485035720871627140",
+            "key": [
+                "support.status.haveCompletedThisLevelV2"
+            ],
+            "value": "レベルクリア",
+            "vid": -6485030233045517000
+        },
+        {
+            "id": "_a6485035644837284223",
+            "key": [
+                "support.subtitle.selectTaskV2"
+            ],
+            "value": "完了したと思うのに報酬を受け取っていないタスクを1つ選択してください。",
+            "vid": -6485032172356225000
+        },
+        {
+            "id": "_a6484961366196467664",
+            "key": [
+                "activeOffers.empty.noOffers"
+            ],
+            "value": "現在利用可能なオファーはありません。プレイを始めて報酬を獲得しましょう！",
+            "vid": -6484955869780422000
+        },
+        {
+            "id": "_a6453762799189907360",
+            "key": [
+                "offerDetails.description.ltoTip"
+            ],
+            "value": "この特典はあなただけのものです!",
+            "vid": -6453721679038793000
+        },
+        {
+            "id": "_a6453762208162142088",
+            "key": [
+                "shared.section.miniChallenges"
+            ],
+            "value": "ミニチャレンジ",
+            "vid": -6453728160345770000
+        },
+        {
+            "id": "_a6453761768397756251",
+            "key": [
+                "offers.modal.miniChallenges.title"
+            ],
+            "value": "ミニチャレンジ - 時間切れ前に受け取ろう",
+            "vid": -6453726135738451000
+        },
+        {
+            "id": "_a6422405885864776177",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseAge"
+            ],
+            "value": "年齢を選択してください",
+            "vid": -6421266259376611000
+        },
+        {
+            "id": "_a6422405737218642411",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseGender"
+            ],
+            "value": "性別を選択してください",
+            "vid": -6421266182268527000
+        },
+        {
+            "id": "_a6422405607161663964",
+            "key": [
+                "experiments.onboardingCopy.treatment.title"
+            ],
+            "value": "あなたにおすすめの特典をカスタマイズしましょう。",
+            "vid": -6421266691691913000
+        },
+        {
+            "id": "_a6421555592397428026",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expired"
+            ],
+            "value": "申し訳ございません。この特典は現在ご利用いただけません。他の特典を探して、引き続き報酬を獲得しましょう。",
+            "vid": -6421265323542258000
+        },
+        {
+            "id": "_a6421555379393893685",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expiring"
+            ],
+            "value": "このオファーはまもなく終了します。終了する前にタスクを完了させましょう。",
+            "vid": -6421261484244147000
+        },
+        {
+            "id": "_a6421554721190155565",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.oldUser"
+            ],
+            "value": "このアプリは以前プレイしたことがあるため、報酬を獲得することはできない。新しいオファーを選んでほしい。",
+            "vid": -6421260085359877000
+        },
+        {
+            "id": "_a6421554495100392743",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.overcap"
+            ],
+            "value": "申し訳ございません。この特典は現在ご利用いただけません。他の特典を探して、引き続き報酬を獲得しましょう。",
+            "vid": -6421264663930479000
+        },
+        {
+            "id": "_a6421554377391445280",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.retry"
+            ],
+            "value": "以前のセットアップが完了しませんでした。もう一度お試しいただき、アプリを入手後すぐに起動してください。",
+            "vid": -6421263918618190000
+        },
+        {
+            "id": "_a6412236652873586389",
+            "key": [
+                "shared.time.label.countdown"
+            ],
+            "value": "残り{time}",
+            "vid": -6412209339029067000
+        },
+        {
+            "id": "_a6400526740356620130",
+            "key": [
+                "tryReward.offers.label.allDeals"
+            ],
+            "value": "すべての特典",
+            "vid": -6400523060710498000
+        },
+        {
+            "id": "_a6400526558894251867",
+            "key": [
+                "tryReward.offers.label.deals"
+            ],
+            "value": "特典",
+            "vid": -6400507838204280000
+        },
+        {
+            "id": "_a6400526424475197270",
+            "key": [
+                "tryReward.offers.label.games"
+            ],
+            "value": "ゲーム",
+            "vid": -6400506377983778000
+        },
+        {
+            "id": "_a6400526270661680969",
+            "key": [
+                "tryReward.offers.section.topEarnings"
+            ],
+            "value": "トップ獲得額",
+            "vid": -6400504893938359000
+        },
+        {
+            "id": "_a6400526122216873796",
+            "key": [
+                "tryReward.offers.section.exploreDeals"
+            ],
+            "value": "他の特典を見る",
+            "vid": -6400503384256085000
+        },
+        {
+            "id": "_a6400525958941007679",
+            "key": [
+                "tryReward.offers.empty.title"
+            ],
+            "value": "現在ご利用可能な特典はありません",
+            "vid": -6400501737070287000
+        },
+        {
+            "id": "_a6400525813985861424",
+            "key": [
+                "tryReward.offers.empty.subtitle"
+            ],
+            "value": "しばらくしてからもう一度お試しください",
+            "vid": -6400499480332140000
+        },
+        {
+            "id": "_a6400525662051393308",
+            "key": [
+                "tryReward.shared.cta.continueMyOffers"
+            ],
+            "value": "自分の特典を続ける",
+            "vid": -6400497805294894000
+        },
+        {
+            "id": "_a6400525482065420040",
+            "key": [
+                "tryReward.shared.cta.playAndEarn"
+            ],
+            "value": "プレイして <b>{amount}</b> を獲得",
+            "vid": -6400495776661043000
         }
     ],
     "message": "OK"

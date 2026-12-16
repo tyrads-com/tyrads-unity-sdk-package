@@ -170,6 +170,14 @@
             "vid": -6761107403373760000
         },
         {
+            "id": "_a6875933646692502503",
+            "key": [
+                "offers.empty.noOffers"
+            ],
+            "value": "Aucune offre disponible pour le moment !",
+            "vid": -6484958481053429000
+        },
+        {
             "id": "_a6875933646692502497",
             "key": [
                 "offers.modal.welcomeBack.button.goToActiveOffers"
@@ -1670,16 +1678,16 @@
             "key": [
                 "offerDetails.description.speedRunPendingRewardTip"
             ],
-            "value": "Terminez plus vite avec une récompense cashback",
-            "vid": -6522095017716727000
+            "value": "Astuce : terminez plus vite avec <icon></icon> Récompense cashback",
+            "vid": -6405128975584425000
         },
         {
             "id": "_a6522140552690251681",
             "key": [
                 "offerDetails.description.speedRunApprovedRewardTip"
             ],
-            "value": "Boosté par une récompense cashback !",
-            "vid": -6522093128535095000
+            "value": "<icon></icon> Boosté par la Récompense cashback !",
+            "vid": -6405124332524672000
         },
         {
             "id": "_a6522140442833041294",
@@ -1696,6 +1704,326 @@
             ],
             "value": "Offre suspendue",
             "vid": -6522089816242895000
+        },
+        {
+            "id": "_a6485038252285086212",
+            "key": [
+                "shared.button.okay"
+            ],
+            "value": "D'accord",
+            "vid": -6484992446257545000
+        },
+        {
+            "id": "_a6485037888420825594",
+            "key": [
+                "shared.label.goal"
+            ],
+            "value": "Objectif",
+            "vid": -6484994176458277000
+        },
+        {
+            "id": "_a6485037667701016009",
+            "key": [
+                "shared.toast.fileDeleted"
+            ],
+            "value": "Fichier supprimé.",
+            "vid": -6484997862682312000
+        },
+        {
+            "id": "_a6485037486238647740",
+            "key": [
+                "support.button.changeFile"
+            ],
+            "value": "Changer de fichier",
+            "vid": -6484999409474518000
+        },
+        {
+            "id": "_a6485037395707546095",
+            "key": [
+                "support.button.example"
+            ],
+            "value": "Exemple",
+            "vid": -6485000861374791000
+        },
+        {
+            "id": "_a6485036881250994642",
+            "key": [
+                "support.description.screenshots"
+            ],
+            "value": "Assurez-vous que votre capture d'écran est correcte",
+            "vid": -6485002977047594000
+        },
+        {
+            "id": "_a6485036802733623754",
+            "key": [
+                "support.input.gamePlayerID"
+            ],
+            "value": "Saisissez l'identifiant du joueur",
+            "vid": -6485004900119201000
+        },
+        {
+            "id": "_a6485036732807431560",
+            "key": [
+                "support.input.orderID"
+            ],
+            "value": "Saisissez l'identifiant de commande",
+            "vid": -6485006804133134000
+        },
+        {
+            "id": "_a6485036625633331644",
+            "key": [
+                "support.modal.deleteFile.cancelButton"
+            ],
+            "value": "Non",
+            "vid": -6485008322605400000
+        },
+        {
+            "id": "_a6485036539130005943",
+            "key": [
+                "support.modal.deleteFile.okButton"
+            ],
+            "value": "Oui, supprimer le fichier",
+            "vid": -6485009882483835000
+        },
+        {
+            "id": "_a6485036447794842029",
+            "key": [
+                "support.modal.deleteFile.subtitle"
+            ],
+            "value": "Êtes-vous sûr de vouloir supprimer ce fichier ?",
+            "vid": -6485011493700551000
+        },
+        {
+            "id": "_a6485036355655615859",
+            "key": [
+                "support.modal.deleteFile.title"
+            ],
+            "value": "Supprimer le fichier ?",
+            "vid": -6485013766476448000
+        },
+        {
+            "id": "_a6485036232643824032",
+            "key": [
+                "support.modal.gamePlayerID.subtitleV2"
+            ],
+            "value": "Votre identifiant de joueur se trouve généralement dans votre profil de jeu, la page de votre compte ou le menu des paramètres. Veuillez vous assurer que l'identifiant est saisi correctement",
+            "vid": -6485022132871414000
+        },
+        {
+            "id": "_a6485036032525191574",
+            "key": [
+                "support.modal.orderID.subtitle"
+            ],
+            "value": "Votre numéro de commande se trouve généralement sur votre reçu d'achat, dans votre historique de transactions ou dans votre boîte de réception e-mail après avoir effectué un paiement.",
+            "vid": -6485024021247739000
+        },
+        {
+            "id": "_a6485035946894281105",
+            "key": [
+                "support.modal.screenshotExample.title"
+            ],
+            "value": "Exemple de capture d'écran",
+            "vid": -6485026689093518000
+        },
+        {
+            "id": "_a6485035815562234250",
+            "key": [
+                "support.page.titleV2"
+            ],
+            "value": "Ticket d'assistance",
+            "vid": -6485028645182686000
+        },
+        {
+            "id": "_a6485035720871627140",
+            "key": [
+                "support.status.haveCompletedThisLevelV2"
+            ],
+            "value": "Niveau terminé",
+            "vid": -6485030704351069000
+        },
+        {
+            "id": "_a6485035644837284223",
+            "key": [
+                "support.subtitle.selectTaskV2"
+            ],
+            "value": "Choisissez une tâche que vous pensez avoir terminée, mais pour laquelle vous n'avez pas reçu de récompense.",
+            "vid": -6485032439583721000
+        },
+        {
+            "id": "_a6484961366196467664",
+            "key": [
+                "activeOffers.empty.noOffers"
+            ],
+            "value": "Aucune offre disponible pour le moment, commencez à jouer pour gagner des récompenses !",
+            "vid": -6484956242234617000
+        },
+        {
+            "id": "_a6453762799189907360",
+            "key": [
+                "offerDetails.description.ltoTip"
+            ],
+            "value": "Ces offres sont uniquement pour vous !",
+            "vid": -6453722170409895000
+        },
+        {
+            "id": "_a6453762208162142088",
+            "key": [
+                "shared.section.miniChallenges"
+            ],
+            "value": "Mini-défis",
+            "vid": -6453728417775372000
+        },
+        {
+            "id": "_a6453761768397756251",
+            "key": [
+                "offers.modal.miniChallenges.title"
+            ],
+            "value": "Mini-défis - À réclamer avant la fin du temps imparti",
+            "vid": -6453726703814985000
+        },
+        {
+            "id": "_a6422405885864776177",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseAge"
+            ],
+            "value": "Sélectionnez votre âge",
+            "vid": -6420362659660855000
+        },
+        {
+            "id": "_a6422405737218642411",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseGender"
+            ],
+            "value": "Choisissez votre sexe",
+            "vid": -6420362580203960000
+        },
+        {
+            "id": "_a6422405607161663964",
+            "key": [
+                "experiments.onboardingCopy.treatment.title"
+            ],
+            "value": "Personnalisons vos recommandations d'offres.",
+            "vid": -6420362763008506000
+        },
+        {
+            "id": "_a6421555592397428026",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expired"
+            ],
+            "value": "Désolé, cette offre n'est plus disponible. Tu peux découvrir d'autres offres pour continuer à gagner des récompenses.",
+            "vid": -6420360686258967000
+        },
+        {
+            "id": "_a6421555379393893685",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expiring"
+            ],
+            "value": "Cette offre ne sera bientôt plus disponible. Essaie de terminer les tâches avant la fin de l'offre.",
+            "vid": -6420359579499581000
+        },
+        {
+            "id": "_a6421554721190155565",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.oldUser"
+            ],
+            "value": "Tu as déjà joué à cette appli, tu ne pourras donc pas gagner de récompenses. Choisis une nouvelle offre.",
+            "vid": -6420359178792554000
+        },
+        {
+            "id": "_a6421554495100392743",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.overcap"
+            ],
+            "value": "Désolé, cette offre n'est plus disponible. Tu peux découvrir d'autres offres pour continuer à gagner des récompenses.",
+            "vid": -6420360584656146000
+        },
+        {
+            "id": "_a6421554377391445280",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.retry"
+            ],
+            "value": "La configuration précédente a échoué. Veuillez réessayer et lancer l'application dès que possible.",
+            "vid": -6420360146301047000
+        },
+        {
+            "id": "_a6412236652873586389",
+            "key": [
+                "shared.time.label.countdown"
+            ],
+            "value": "Plus que {time}",
+            "vid": -6412234491095751000
+        },
+        {
+            "id": "_a6400526740356620130",
+            "key": [
+                "tryReward.offers.label.allDeals"
+            ],
+            "value": "Toutes les offres",
+            "vid": -6400523575569703000
+        },
+        {
+            "id": "_a6400526558894251867",
+            "key": [
+                "tryReward.offers.label.deals"
+            ],
+            "value": "Offres",
+            "vid": -6400508203142282000
+        },
+        {
+            "id": "_a6400526424475197270",
+            "key": [
+                "tryReward.offers.label.games"
+            ],
+            "value": "Jeux",
+            "vid": -6400506734934556000
+        },
+        {
+            "id": "_a6400526270661680969",
+            "key": [
+                "tryReward.offers.section.topEarnings"
+            ],
+            "value": "Meilleurs gains",
+            "vid": -6400505333300092000
+        },
+        {
+            "id": "_a6400526122216873796",
+            "key": [
+                "tryReward.offers.section.exploreDeals"
+            ],
+            "value": "Découvrir d'autres offres",
+            "vid": -6400503831605042000
+        },
+        {
+            "id": "_a6400525958941007679",
+            "key": [
+                "tryReward.offers.empty.title"
+            ],
+            "value": "Aucune offre disponible pour le moment",
+            "vid": -6400502324540014000
+        },
+        {
+            "id": "_a6400525813985861424",
+            "key": [
+                "tryReward.offers.empty.subtitle"
+            ],
+            "value": "Veuillez réessayer plus tard",
+            "vid": -6400500163903028000
+        },
+        {
+            "id": "_a6400525662051393308",
+            "key": [
+                "tryReward.shared.cta.continueMyOffers"
+            ],
+            "value": "Continuer mes offres",
+            "vid": -6400498229020261000
+        },
+        {
+            "id": "_a6400525482065420040",
+            "key": [
+                "tryReward.shared.cta.playAndEarn"
+            ],
+            "value": "Jouer et gagner <b>{amount}</b>",
+            "vid": -6400496277024733000
         }
     ],
     "message": "OK"

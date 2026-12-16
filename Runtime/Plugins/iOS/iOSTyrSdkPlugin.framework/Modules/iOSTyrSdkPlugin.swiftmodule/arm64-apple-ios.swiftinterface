@@ -1,6 +1,6 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.3.3 effective-5.10 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
-// swift-module-flags: -target arm64-apple-ios12.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name iOSTyrSdkPlugin
+// swift-module-flags: -target arm64-apple-ios13.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name iOSTyrSdkPlugin
 // swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.3
 import AVFoundation
 import AdSupport
@@ -33,10 +33,8 @@ public struct Device {
   @objc public func requestAppTrackingPermissionSilent(completion: @escaping (Swift.Bool) -> Swift.Void)
   @objc public func requestAppTrackingPermissionOnStartup(completion: @escaping (Swift.Bool) -> Swift.Void)
   @objc public func hasAppTrackingPermission() -> Swift.Bool
-  @objc public func getTrackingAuthorizationStatusString() -> Swift.String
   @objc public func checkInfoPlistConfiguration() -> Swift.Bool
   @objc public func isLimitAdTrackingEnabled() -> Swift.Bool
-  @objc public func forceRequestTrackingPermission(completion: @escaping (Swift.Bool) -> Swift.Void)
   @objc deinit
 }
 @_inheritsConvenienceInitializers @objc public class DeviceDataUtility : ObjectiveC.NSObject {
@@ -85,7 +83,7 @@ extension iOSTyrSdkPlugin.SdkUrlDescriptor : Swift.CustomStringConvertible {
 }
 @_inheritsConvenienceInitializers @objc public class TyrSdkPlugin : ObjectiveC.NSObject {
   @objc public func initialize() -> Swift.Bool
-  @objc public func getTrackingPermissionStatusSelected() -> Swift.String
+  @objc public func requestTrackingAuthorization(completion: @escaping (Swift.String) -> Swift.Void)
   @objc public func fetchAdvertisingIdAsync()
   @objc public func getAdvertisingIdFetchCompleted() -> Swift.Bool
   @objc public func hasAppTrackingPermission() -> Swift.Bool
@@ -95,13 +93,16 @@ extension iOSTyrSdkPlugin.SdkUrlDescriptor : Swift.CustomStringConvertible {
   @objc public func preloadNativeWebView(url: Swift.String)
   @objc public func openNativeWebView(url: Swift.String, orientationPreference: Swift.String)
   @objc public func checkInfoPlistConfiguration() -> Swift.Bool
-  @objc public func getCurrentPermissionStatus() -> Swift.String
-  @objc public func forceRequestTrackingPermission() -> Swift.Bool
   @objc public func isLimitAdTrackingEnabled() -> Swift.Bool
   @objc override dynamic public init()
   @objc deinit
 }
 public typealias LanguageChangeCallback = @convention(c) (Swift.UnsafePointer<Swift.CChar>) -> Swift.Void
+public typealias NativeLogCallback = @convention(c) (Swift.UnsafePointer<Swift.CChar>) -> Swift.Void
+@_cdecl("tyrads_registerNativeLogCallback")
+public func registerNativeLogCallback(_ callback: iOSTyrSdkPlugin.NativeLogCallback?)
+@_cdecl("tyrads_setNativeLogLevels")
+public func setNativeLogLevels(_ levels: Swift.Int32)
 @_cdecl("tyrads_registerLanguageChangeCallback")
 public func registerLanguageChangeCallback(_ callback: iOSTyrSdkPlugin.LanguageChangeCallback?)
 @_cdecl("tyrads_notifyLanguageChange")
@@ -123,8 +124,6 @@ public func notifyOfferwallClosed()
 public func notifyOfferwallFailed(_ reasonCode: Swift.UnsafePointer<Swift.CChar>)
 @_cdecl("tyrads_initialize")
 public func initialize() -> Swift.Bool
-@_cdecl("tyrads_getTrackingPermissionStatusSelected")
-public func getTrackingPermissionStatusSelected() -> Swift.UnsafePointer<Swift.CChar>?
 @_cdecl("tyrads_fetchAdvertisingIdAsync")
 public func fetchAdvertisingIdAsync()
 @_cdecl("tyrads_getAdvertisingIdFetchCompleted")
@@ -137,13 +136,12 @@ public func getDeviceData() -> Swift.UnsafePointer<Swift.CChar>?
 public func preloadNativeWebView(_ url: Swift.UnsafePointer<Swift.CChar>)
 @_cdecl("tyrads_openNativeWebView")
 public func openNativeWebView(_ url: Swift.UnsafePointer<Swift.CChar>, _ orientationPreference: Swift.UnsafePointer<Swift.CChar>)
+public typealias TrackingAuthorizationCallback = @convention(c) (Swift.UnsafePointer<Swift.CChar>) -> Swift.Void
+@_cdecl("tyrads_requestTrackingAuthorization")
+public func requestTrackingAuthorization(_ callback: iOSTyrSdkPlugin.TrackingAuthorizationCallback?)
 @_cdecl("tyrads_hasAppTrackingPermission")
 public func hasAppTrackingPermission() -> Swift.Bool
 @_cdecl("tyrads_requestAppTrackingPermission")
 public func requestAppTrackingPermission() -> Swift.Bool
-@_cdecl("tyrads_getCurrentPermissionStatus")
-public func getCurrentPermissionStatus() -> Swift.UnsafePointer<Swift.CChar>?
-@_cdecl("tyrads_forceRequestTrackingPermission")
-public func forceRequestTrackingPermission() -> Swift.Bool
 @_cdecl("tyrads_isLimitAdTrackingEnabled")
 public func isLimitAdTrackingEnabled() -> Swift.Bool

@@ -1,31 +1,30 @@
 {
-    "name": "com.tyrads.unity-sdk",
-    "version": "4.0.5",
-    "displayName": "TyrAds Unity SDK",
-    "description": "The package provides the TyrAds SDK for Unity.",
-    "unity": "2021.3",
-    "hideInEditor": false,
-    "documentationUrl": "https://sdk-doc.tyrads.com",
-    "keywords": [
-        "ads",
-        "advertising",
-        "monetization",
-        "sdk",
-        "tyrads",
-        "unity"
-    ],
-    "author": {
-        "name": "Tyrads PTE. LTD.",
-        "email": "tech@tyrads.com"
-    },
-    "samples":[
-        {
-            "displayName": "Demo",
-            "description": "Basic usage",
-            "path": "Samples~/Demo"
-        }
-    ],
-    "dependencies": {
-        "com.google.external-dependency-manager": "1.2.186"
+  "name": "com.tyrads.unity-sdk",
+  "version": "4.0.6",
+  "displayName": "TyrAds Unity SDK",
+  "description": "The package provides the TyrAds SDK for Unity.",
+  "unity": "2021.3",
+  "hideInEditor": false,
+  "documentationUrl": "https://sdk-doc.tyrads.com",
+  "keywords": [
+    "ads",
+    "advertising",
+    "monetization",
+    "sdk",
+    "tyrads",
+    "unity"
+  ],
+  "author": {
+    "name": "Tyrads PTE. LTD.",
+    "email": "tech@tyrads.com"
+  },
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "Basic usage",
+      "path": "Samples~/Demo"
     }
+  ],
+  "dependencies": {
+  }
 }

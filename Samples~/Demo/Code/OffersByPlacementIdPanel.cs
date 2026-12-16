@@ -10,25 +10,25 @@ namespace TyrAds.Demo
         [SerializeField] private PlacementIdData placementIdCoins;
         [SerializeField] private PlacementIdData placementIdGems;
         [SerializeField] private PlacementIdData placementIdCash;
-        
+
         [SerializeField] private Button coinsOffersButton;
         [SerializeField] private Button gemsOffersButton;
         [SerializeField] private Button cashOffersButton;
 
         private void Start()
         {
-            coinsOffersButton.onClick.AddListener(OnShowCoins);   
-            gemsOffersButton.onClick.AddListener(OnShowGems);   
-            cashOffersButton.onClick.AddListener(OnShowCash);   
+            coinsOffersButton.onClick.AddListener(OnShowCoins);
+            gemsOffersButton.onClick.AddListener(OnShowGems);
+            cashOffersButton.onClick.AddListener(OnShowCash);
         }
-        
+
         private void OnDestroy()
         {
-            coinsOffersButton.onClick.RemoveListener(OnShowCoins);   
-            gemsOffersButton.onClick.RemoveListener(OnShowGems);   
-            cashOffersButton.onClick.RemoveListener(OnShowCash);   
+            coinsOffersButton.onClick.RemoveListener(OnShowCoins);
+            gemsOffersButton.onClick.RemoveListener(OnShowGems);
+            cashOffersButton.onClick.RemoveListener(OnShowCash);
         }
-        
+
         public void SwitchButtonInteractability(bool isInteractable)
         {
             coinsOffersButton.interactable = isInteractable;
@@ -44,9 +44,9 @@ namespace TyrAds.Demo
 #elif UNITY_IPHONE
             OnOfferClicked(data.iOS);
             return;
-#endif 
+#endif
         }
-        
+
         private void OnOfferClicked(uint placementId)
         {
             if (placementId == 0)
@@ -54,7 +54,7 @@ namespace TyrAds.Demo
                 Debug.LogWarning("Placement ID is not set.");
                 return;
             }
-            
+
             TyrSDKPlugin.Instance.ShowOffers(new OffersRoutingData(placementId));
         }
 
@@ -79,5 +79,5 @@ namespace TyrAds.Demo
     {
         public uint Android;
         public uint iOS;
-    } 
+    }
 }

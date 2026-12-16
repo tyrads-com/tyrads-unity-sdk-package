@@ -523,28 +523,6 @@
           },
           {
             "kind": "Function",
-            "name": "getTrackingAuthorizationStatusString",
-            "printedName": "getTrackingAuthorizationStatusString()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@iOSTyrSdkPlugin@objc(cs)AdvertisingIdUtility(im)getTrackingAuthorizationStatusString",
-            "mangledName": "$s15iOSTyrSdkPlugin20AdvertisingIdUtilityC36getTrackingAuthorizationStatusStringSSyF",
-            "moduleName": "iOSTyrSdkPlugin",
-            "declAttributes": [
-              "AccessControl",
-              "ObjC"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "checkInfoPlistConfiguration",
             "printedName": "checkInfoPlistConfiguration()",
             "children": [
@@ -581,46 +559,6 @@
             "usr": "c:@M@iOSTyrSdkPlugin@objc(cs)AdvertisingIdUtility(im)isLimitAdTrackingEnabled",
             "mangledName": "$s15iOSTyrSdkPlugin20AdvertisingIdUtilityC24isLimitAdTrackingEnabledSbyF",
             "moduleName": "iOSTyrSdkPlugin",
-            "declAttributes": [
-              "AccessControl",
-              "ObjC"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "forceRequestTrackingPermission",
-            "printedName": "forceRequestTrackingPermission(completion:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(Swift.Bool) -> ()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Bool",
-                    "printedName": "Swift.Bool",
-                    "usr": "s:Sb"
-                  }
-                ]
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@iOSTyrSdkPlugin@objc(cs)AdvertisingIdUtility(im)forceRequestTrackingPermissionWithCompletion:",
-            "mangledName": "$s15iOSTyrSdkPlugin20AdvertisingIdUtilityC30forceRequestTrackingPermission10completionyySbc_tF",
-            "moduleName": "iOSTyrSdkPlugin",
-            "objc_name": "forceRequestTrackingPermissionWithCompletion:",
             "declAttributes": [
               "AccessControl",
               "ObjC"
@@ -2084,6 +2022,13 @@
         "moduleName": "iOSTyrSdkPlugin"
       },
       {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "iOSTyrSdkPlugin"
+      },
+      {
         "kind": "TypeDecl",
         "name": "TyrSdkPlugin",
         "printedName": "TyrSdkPlugin",
@@ -2112,23 +2057,42 @@
           },
           {
             "kind": "Function",
-            "name": "getTrackingPermissionStatusSelected",
-            "printedName": "getTrackingPermissionStatusSelected()",
+            "name": "requestTrackingAuthorization",
+            "printedName": "requestTrackingAuthorization(completion:)",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.String) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
               }
             ],
             "declKind": "Func",
-            "usr": "c:@M@iOSTyrSdkPlugin@objc(cs)TyrSdkPlugin(im)getTrackingPermissionStatusSelected",
-            "mangledName": "$s15iOSTyrSdkPlugin03TyrbC0C35getTrackingPermissionStatusSelectedSSyF",
+            "usr": "c:@M@iOSTyrSdkPlugin@objc(cs)TyrSdkPlugin(im)requestTrackingAuthorizationWithCompletion:",
+            "mangledName": "$s15iOSTyrSdkPlugin03TyrbC0C28requestTrackingAuthorization10completionyySSc_tF",
             "moduleName": "iOSTyrSdkPlugin",
+            "objc_name": "requestTrackingAuthorizationWithCompletion:",
             "declAttributes": [
               "AccessControl",
-              "ObjC"
+              "ObjC",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -2349,50 +2313,6 @@
           },
           {
             "kind": "Function",
-            "name": "getCurrentPermissionStatus",
-            "printedName": "getCurrentPermissionStatus()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@iOSTyrSdkPlugin@objc(cs)TyrSdkPlugin(im)getCurrentPermissionStatus",
-            "mangledName": "$s15iOSTyrSdkPlugin03TyrbC0C26getCurrentPermissionStatusSSyF",
-            "moduleName": "iOSTyrSdkPlugin",
-            "declAttributes": [
-              "AccessControl",
-              "ObjC"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "forceRequestTrackingPermission",
-            "printedName": "forceRequestTrackingPermission()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "c:@M@iOSTyrSdkPlugin@objc(cs)TyrSdkPlugin(im)forceRequestTrackingPermission",
-            "mangledName": "$s15iOSTyrSdkPlugin03TyrbC0C30forceRequestTrackingPermissionSbyF",
-            "moduleName": "iOSTyrSdkPlugin",
-            "declAttributes": [
-              "AccessControl",
-              "ObjC"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "isLimitAdTrackingEnabled",
             "printedName": "isLimitAdTrackingEnabled()",
             "children": [
@@ -2535,6 +2455,89 @@
         "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "iOSTyrSdkPlugin"
+      },
+      {
+        "kind": "Function",
+        "name": "registerNativeLogCallback",
+        "printedName": "registerNativeLogCallback(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "Optional",
+            "printedName": "((Swift.UnsafePointer<Swift.Int8>) -> ())?",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.UnsafePointer<Swift.Int8>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UnsafePointer",
+                    "printedName": "Swift.UnsafePointer<Swift.Int8>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int8",
+                        "printedName": "Swift.Int8",
+                        "usr": "s:s4Int8V"
+                      }
+                    ],
+                    "usr": "s:SP"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:Sq"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "c:(cm)registerNativeLogCallback:",
+        "mangledName": "$s15iOSTyrSdkPlugin25registerNativeLogCallbackyyySPys4Int8VGXCSgF",
+        "moduleName": "iOSTyrSdkPlugin",
+        "declAttributes": [
+          "AccessControl",
+          "CDecl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "setNativeLogLevels",
+        "printedName": "setNativeLogLevels(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "Int32",
+            "printedName": "Swift.Int32",
+            "usr": "s:s5Int32V"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "c:(cm)setNativeLogLevels:",
+        "mangledName": "$s15iOSTyrSdkPlugin18setNativeLogLevelsyys5Int32VF",
+        "moduleName": "iOSTyrSdkPlugin",
+        "declAttributes": [
+          "AccessControl",
+          "CDecl",
+          "RawDocComment"
+        ],
+        "funcSelfKind": "NonMutating"
       },
       {
         "kind": "Function",
@@ -2875,44 +2878,6 @@
       },
       {
         "kind": "Function",
-        "name": "getTrackingPermissionStatusSelected",
-        "printedName": "getTrackingPermissionStatusSelected()",
-        "children": [
-          {
-            "kind": "TypeNominal",
-            "name": "Optional",
-            "printedName": "Swift.UnsafePointer<Swift.Int8>?",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "UnsafePointer",
-                "printedName": "Swift.UnsafePointer<Swift.Int8>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int8",
-                    "printedName": "Swift.Int8",
-                    "usr": "s:s4Int8V"
-                  }
-                ],
-                "usr": "s:SP"
-              }
-            ],
-            "usr": "s:Sq"
-          }
-        ],
-        "declKind": "Func",
-        "usr": "c:(cm)getTrackingPermissionStatusSelected",
-        "mangledName": "$s15iOSTyrSdkPlugin35getTrackingPermissionStatusSelectedSPys4Int8VGSgyF",
-        "moduleName": "iOSTyrSdkPlugin",
-        "declAttributes": [
-          "AccessControl",
-          "CDecl"
-        ],
-        "funcSelfKind": "NonMutating"
-      },
-      {
-        "kind": "Function",
         "name": "fetchAdvertisingIdAsync",
         "printedName": "fetchAdvertisingIdAsync()",
         "children": [
@@ -3116,6 +3081,61 @@
       },
       {
         "kind": "Function",
+        "name": "requestTrackingAuthorization",
+        "printedName": "requestTrackingAuthorization(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "Optional",
+            "printedName": "((Swift.UnsafePointer<Swift.Int8>) -> ())?",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.UnsafePointer<Swift.Int8>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UnsafePointer",
+                    "printedName": "Swift.UnsafePointer<Swift.Int8>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int8",
+                        "printedName": "Swift.Int8",
+                        "usr": "s:s4Int8V"
+                      }
+                    ],
+                    "usr": "s:SP"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:Sq"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "c:(cm)requestTrackingAuthorization:",
+        "mangledName": "$s15iOSTyrSdkPlugin28requestTrackingAuthorizationyyySPys4Int8VGXCSgF",
+        "moduleName": "iOSTyrSdkPlugin",
+        "declAttributes": [
+          "AccessControl",
+          "CDecl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
         "name": "hasAppTrackingPermission",
         "printedName": "hasAppTrackingPermission()",
         "children": [
@@ -3160,66 +3180,6 @@
       },
       {
         "kind": "Function",
-        "name": "getCurrentPermissionStatus",
-        "printedName": "getCurrentPermissionStatus()",
-        "children": [
-          {
-            "kind": "TypeNominal",
-            "name": "Optional",
-            "printedName": "Swift.UnsafePointer<Swift.Int8>?",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "UnsafePointer",
-                "printedName": "Swift.UnsafePointer<Swift.Int8>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Int8",
-                    "printedName": "Swift.Int8",
-                    "usr": "s:s4Int8V"
-                  }
-                ],
-                "usr": "s:SP"
-              }
-            ],
-            "usr": "s:Sq"
-          }
-        ],
-        "declKind": "Func",
-        "usr": "c:(cm)getCurrentPermissionStatus",
-        "mangledName": "$s15iOSTyrSdkPlugin26getCurrentPermissionStatusSPys4Int8VGSgyF",
-        "moduleName": "iOSTyrSdkPlugin",
-        "declAttributes": [
-          "AccessControl",
-          "CDecl"
-        ],
-        "funcSelfKind": "NonMutating"
-      },
-      {
-        "kind": "Function",
-        "name": "forceRequestTrackingPermission",
-        "printedName": "forceRequestTrackingPermission()",
-        "children": [
-          {
-            "kind": "TypeNominal",
-            "name": "Bool",
-            "printedName": "Swift.Bool",
-            "usr": "s:Sb"
-          }
-        ],
-        "declKind": "Func",
-        "usr": "c:(cm)forceRequestTrackingPermission",
-        "mangledName": "$s15iOSTyrSdkPlugin30forceRequestTrackingPermissionSbyF",
-        "moduleName": "iOSTyrSdkPlugin",
-        "declAttributes": [
-          "AccessControl",
-          "CDecl"
-        ],
-        "funcSelfKind": "NonMutating"
-      },
-      {
-        "kind": "Function",
         "name": "isLimitAdTrackingEnabled",
         "printedName": "isLimitAdTrackingEnabled()",
         "children": [
@@ -3245,851 +3205,942 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 258,
       "length": 11,
       "value": "\"iPhone 6S\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 304,
       "length": 16,
       "value": "\"iPhone 6S Plus\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 355,
       "length": 11,
       "value": "\"iPhone SE\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 401,
       "length": 10,
       "value": "\"iPhone 7\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 446,
       "length": 15,
       "value": "\"iPhone 7 Plus\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 496,
       "length": 10,
       "value": "\"iPhone 8\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 541,
       "length": 15,
       "value": "\"iPhone 8 Plus\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 591,
       "length": 10,
       "value": "\"iPhone X\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 636,
       "length": 11,
       "value": "\"iPhone XS\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 682,
       "length": 15,
       "value": "\"iPhone XS Max\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 732,
       "length": 11,
       "value": "\"iPhone XR\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 778,
       "length": 11,
       "value": "\"iPhone 11\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 824,
       "length": 15,
       "value": "\"iPhone 11 Pro\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 874,
       "length": 19,
       "value": "\"iPhone 11 Pro Max\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 928,
       "length": 28,
       "value": "\"iPhone SE (2nd generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 991,
       "length": 16,
       "value": "\"iPhone 12 Mini\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1042,
       "length": 11,
       "value": "\"iPhone 12\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1088,
       "length": 15,
       "value": "\"iPhone 12 Pro\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1138,
       "length": 19,
       "value": "\"iPhone 12 Pro Max\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1192,
       "length": 16,
       "value": "\"iPhone 13 Mini\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1243,
       "length": 11,
       "value": "\"iPhone 13\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1289,
       "length": 15,
       "value": "\"iPhone 13 Pro\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1339,
       "length": 19,
       "value": "\"iPhone 13 Pro Max\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1393,
       "length": 28,
       "value": "\"iPhone SE (3rd generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1456,
       "length": 11,
       "value": "\"iPhone 14\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1502,
       "length": 16,
       "value": "\"iPhone 14 Plus\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1553,
       "length": 15,
       "value": "\"iPhone 14 Pro\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1603,
       "length": 19,
       "value": "\"iPhone 14 Pro Max\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1657,
       "length": 11,
       "value": "\"iPhone 15\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1703,
       "length": 16,
       "value": "\"iPhone 15 Plus\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1754,
       "length": 15,
       "value": "\"iPhone 15 Pro\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1804,
       "length": 19,
       "value": "\"iPhone 15 Pro Max\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1858,
       "length": 15,
       "value": "\"iPhone 16 Pro\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1908,
       "length": 19,
       "value": "\"iPhone 16 Pro Max\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 1962,
       "length": 11,
       "value": "\"iPhone 16\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2008,
       "length": 16,
       "value": "\"iPhone 16 Plus\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2059,
       "length": 12,
       "value": "\"iPhone 16e\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2106,
       "length": 15,
       "value": "\"iPhone 17 Pro\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2156,
       "length": 19,
       "value": "\"iPhone 17 Pro Max\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2210,
       "length": 11,
       "value": "\"iPhone 17\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2256,
       "length": 12,
       "value": "\"iPhone Air\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2401,
       "length": 6,
       "value": "\"iPad\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2442,
       "length": 8,
       "value": "\"iPad 2\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2485,
       "length": 23,
       "value": "\"iPad (3rd generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2543,
       "length": 23,
       "value": "\"iPad (4th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2601,
       "length": 23,
       "value": "\"iPad (5th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2659,
       "length": 23,
       "value": "\"iPad (6th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2717,
       "length": 23,
       "value": "\"iPad (7th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2775,
       "length": 23,
       "value": "\"iPad (8th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2833,
       "length": 24,
       "value": "\"iPad (9th generationn)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 2892,
       "length": 24,
       "value": "\"iPad (10th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3055,
       "length": 10,
       "value": "\"iPad Air\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3100,
       "length": 12,
       "value": "\"iPad Air 2\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3147,
       "length": 27,
       "value": "\"iPad Air (3rd generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3209,
       "length": 27,
       "value": "\"iPad Air (4th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3271,
       "length": 27,
       "value": "\"iPad Air (5th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3438,
       "length": 11,
       "value": "\"iPad Mini\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3484,
       "length": 13,
       "value": "\"iPad Mini 2\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3532,
       "length": 13,
       "value": "\"iPad Mini 3\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3580,
       "length": 13,
       "value": "\"iPad Mini 4\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3628,
       "length": 28,
       "value": "\"iPad mini (5th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3691,
       "length": 28,
       "value": "\"iPad mini (6th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3858,
       "length": 21,
       "value": "\"iPad Pro (9.7-inch)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3914,
       "length": 20,
       "value": "\"iPad Pro (12-inch)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 3969,
       "length": 37,
       "value": "\"iPad Pro (12-inch) (2nd generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4041,
       "length": 22,
       "value": "\"iPad Pro (10.5-inch)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4098,
       "length": 20,
       "value": "\"iPad Pro (11-inch)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4153,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (3rd generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4227,
       "length": 37,
       "value": "\"iPad Pro (11-inch) (2nd generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4299,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (4th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4373,
       "length": 37,
       "value": "\"iPad Pro (11-inch) (3rd generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4445,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (5th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4519,
       "length": 37,
       "value": "\"iPad Pro (11-inch) (4th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4591,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (6th generation)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4665,
       "length": 23,
       "value": "\"iPad Pro 11-inch (M2)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4723,
       "length": 23,
       "value": "\"iPad Pro 11-inch (M4)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/DeviceNameUtilities\/DeviceModel.swift",
       "kind": "StringLiteral",
       "offset": 4781,
       "length": 23,
       "value": "\"iPad Pro 13-inch (M4)\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/AdvertisingIdUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/AdvertisingIdUtility.swift",
       "kind": "BooleanLiteral",
       "offset": 170,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/AdvertisingIdUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/AdvertisingIdUtility.swift",
       "kind": "StringLiteral",
       "offset": 207,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/AdvertisingIdUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/AdvertisingIdUtility.swift",
       "kind": "StringLiteral",
       "offset": 232,
-      "length": 22,
-      "value": "\"AdvertisingIdUtility\""
+      "length": 26,
+      "value": "\"TyrSDK.iOS.AdvertisingId\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/DeviceDataUtility.swift",
+      "kind": "StringLiteral",
+      "offset": 223,
+      "length": 23,
+      "value": "\"TyrSDK.iOS.DeviceData\""
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
       "kind": "Array",
       "offset": 348,
       "length": 23,
       "value": "[\"lang\", \"token\", \"to\"]"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
       "kind": "StringLiteral",
       "offset": 409,
       "length": 6,
       "value": "\"lang\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
       "kind": "StringLiteral",
       "offset": 450,
       "length": 7,
       "value": "\"token\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
       "kind": "StringLiteral",
       "offset": 489,
       "length": 4,
       "value": "\"to\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
       "kind": "StringLiteral",
       "offset": 563,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
       "kind": "StringLiteral",
       "offset": 581,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
       "kind": "StringLiteral",
       "offset": 603,
       "length": 3,
       "value": "\"\/\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
       "kind": "StringLiteral",
       "offset": 623,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
       "kind": "StringLiteral",
       "offset": 645,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
       "kind": "Dictionary",
       "offset": 669,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/SdkUrlDescriptor.swift",
       "kind": "BooleanLiteral",
       "offset": 691,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "kind": "StringLiteral",
+      "offset": 586,
+      "length": 20,
+      "value": "\"TyrSDK.iOS.WebView\""
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "BooleanLiteral",
-      "offset": 9355,
+      "offset": 9973,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "IntegerLiteral",
-      "offset": 10215,
+      "offset": 10833,
       "length": 6,
       "value": "-10000"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "IntegerLiteral",
-      "offset": 10262,
+      "offset": 10880,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "FloatLiteral",
-      "offset": 10310,
+      "offset": 10928,
       "length": 3,
       "value": "0.3"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "FloatLiteral",
-      "offset": 10361,
+      "offset": 10979,
       "length": 4,
       "value": "0.25"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "Array",
-      "offset": 10401,
+      "offset": 11019,
       "length": 120,
       "value": "[\"sdk.tyrads.com\", \"sdk.tyrads.ngrok.app\", \"staging.tyr-sdk-webapp-monorepo-v4.pages.dev\"]"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "Array",
-      "offset": 10555,
+      "offset": 11173,
       "length": 38,
       "value": "[\"apps.apple.com\", \"itunes.apple.com\"]"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "Array",
-      "offset": 10622,
+      "offset": 11240,
       "length": 63,
       "value": "[\"\/back\", \"\/close\", \"\/close-app\", \"back\", \"close\", \"close-app\"]"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 10837,
+      "offset": 11455,
       "length": 20,
       "value": "\"NATIVE_UNAVAILABLE\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 10895,
+      "offset": 11513,
       "length": 12,
       "value": "\"LOAD_ERROR\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "BooleanLiteral",
-      "offset": 11349,
+      "offset": 11967,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 11462,
+      "offset": 12080,
       "length": 6,
       "value": "\"auto\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 15193,
+      "offset": 15811,
       "length": 10,
       "value": "\"portrait\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 15247,
+      "offset": 15865,
       "length": 11,
       "value": "\"landscape\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 15326,
+      "offset": 15944,
       "length": 16,
       "value": "\"landscape_left\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 15391,
+      "offset": 16009,
       "length": 17,
       "value": "\"landscape_right\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 15622,
+      "offset": 16240,
       "length": 10,
       "value": "\"portrait\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 15644,
+      "offset": 16262,
       "length": 16,
       "value": "\"landscape_left\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 15672,
+      "offset": 16290,
       "length": 17,
       "value": "\"landscape_right\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "BooleanLiteral",
-      "offset": 15711,
+      "offset": 16329,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "BooleanLiteral",
-      "offset": 15742,
+      "offset": 16360,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 17405,
+      "offset": 18023,
       "length": 10,
       "value": "\"portrait\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 17459,
+      "offset": 18077,
       "length": 11,
       "value": "\"landscape\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 17519,
+      "offset": 18137,
       "length": 16,
       "value": "\"landscape_left\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKUtilities\/WebViewUtility.swift",
       "kind": "StringLiteral",
-      "offset": 17584,
+      "offset": 18202,
       "length": 17,
       "value": "\"landscape_right\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKPlugin.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKPlugin.swift",
       "kind": "StringLiteral",
-      "offset": 237,
-      "length": 8,
-      "value": "\"TyrSDK\""
+      "offset": 250,
+      "length": 19,
+      "value": "\"TyrSDK.iOS.Plugin\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKPlugin.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKPlugin.swift",
       "kind": "BooleanLiteral",
-      "offset": 284,
+      "offset": 308,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKPlugin.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKPlugin.swift",
       "kind": "StringLiteral",
-      "offset": 322,
+      "offset": 346,
       "length": 7,
       "value": "\"1.0.0\""
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKPlugin.swift",
-      "kind": "StringLiteral",
-      "offset": 371,
-      "length": 10,
-      "value": "\"selected\""
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1317,
+      "length": 1,
+      "value": "1"
     },
     {
-      "filePath": "\/Volumes\/My Shared Files\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/TyrSDKPlugin.swift",
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1322,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1369,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1374,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1420,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1425,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1474,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1479,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1526,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1531,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
       "kind": "StringLiteral",
-      "offset": 427,
-      "length": 37,
-      "value": "\"TrackingAuthorizationStatusSelected\""
+      "offset": 1683,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "StringLiteral",
+      "offset": 1934,
+      "length": 5,
+      "value": "\"UTC\""
+    },
+    {
+      "filePath": "\/Users\/dmedvediev\/Documents\/Projects\/TyrAds\/tyrads-unity-sdk-iframe-release\/src\/ios-native-plugin\/iOSTyrSdkPlugin\/UnityTyrSDKBridge.swift",
+      "kind": "Array",
+      "offset": 2142,
+      "length": 2,
+      "value": "[]"
     }
   ]
 }

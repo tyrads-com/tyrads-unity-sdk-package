@@ -12,14 +12,14 @@ namespace TyrAds.Demo
         private readonly List<UserGender> _availableGenders = Enum.GetValues(typeof(UserGender))
             .Cast<UserGender>()
             .ToList();
-        
+
         [SerializeField] private Toggle useUserInfoToggle;
         [SerializeField] private InputField phoneNumberInput;
         [SerializeField] private InputField userEmailInput;
         [SerializeField] private InputField userGroupInput;
         [SerializeField] private InputField userAgeInput;
         [SerializeField] private Dropdown userGenderDropdown;
-        
+
         private void Awake()
         {
             userGenderDropdown.ClearOptions();
@@ -39,8 +39,7 @@ namespace TyrAds.Demo
                 userEmail: GetInput(userEmailInput),
                 userGroup: GetInput(userGroupInput),
                 userAge: GetAge(),
-                userGender: GetGender()
-            );
+                userGender: GetGender());
         }
 
         private string GetInput(InputField input)
@@ -56,7 +55,7 @@ namespace TyrAds.Demo
         private UserGender GetGender()
         {
             int dropdownIndex = userGenderDropdown.value;
-            
+
             if (dropdownIndex < 0 || dropdownIndex >= _availableGenders.Count)
             {
                 return UserGender.Undefined;

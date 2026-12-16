@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Used instead of ../AndroidManifest.xml on Android Gradle Plugin versions older than 7.0, which require
+     a package attribute. It declares no permissions of its own (see ../AndroidManifest.xml); keep the two in sync. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.tyrads.sdk.androidlib">
+</manifest>

@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <dependencies>
     <androidPackages>
         <repositories>
             <repository>https://maven.google.com</repository>
         </repositories>
-        <androidPackage spec="com.google.android.play:integrity:1.4.0+" />
+        <androidPackage spec="androidx.core:core:1.6.0+"/>
+        <androidPackage spec="com.google.android.play:integrity:1.4.0+"/>
     </androidPackages>
 </dependencies>

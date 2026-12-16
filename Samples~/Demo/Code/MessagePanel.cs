@@ -15,7 +15,7 @@ namespace TyrAds.Demo
         {
             closeButton.onClick.AddListener(OnClose);
         }
-        
+
         private void OnDisable()
         {
             closeButton.onClick.RemoveListener(OnClose);
@@ -23,14 +23,14 @@ namespace TyrAds.Demo
 
         public void SetMessage(string error, string header, Color colorScheme)
         {
-            foreach (var graphic in graphics)
+            foreach (Graphic graphic in graphics)
             {
                 if (graphic != null)
                 {
                     graphic.color = colorScheme;
                 }
             }
-            
+
             headerText.text = header;
             messageText.text = error;
             gameObject.SetActive(true);

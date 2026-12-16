@@ -10,26 +10,26 @@ namespace TyrAds.Demo
     public class RoutingPanel : MonoBehaviour
     {
         public event Action<(string Route, string CampaignId)> RouteClicked;
-        
+
         private readonly Dictionary<string, string> _availableDeepLinkRoutes = new()
         {
             { nameof(TyradsDeepRoutes.Offers), TyradsDeepRoutes.Offers },
             { nameof(TyradsDeepRoutes.ActiveOffers), TyradsDeepRoutes.ActiveOffers },
             { nameof(TyradsDeepRoutes.Offer), TyradsDeepRoutes.Offer },
-            { nameof(TyradsDeepRoutes.Support), TyradsDeepRoutes.Support }
+            { nameof(TyradsDeepRoutes.Support), TyradsDeepRoutes.Support },
         };
-        
+
         [SerializeField] private Dropdown routeDropdown;
         [SerializeField] private InputField routeCampaignIdInput;
         [SerializeField] private Button routeButton;
-        
+
         private void Awake()
         {
             if (routeButton != null)
             {
                 routeButton.onClick.AddListener(OnShowOffersWithDeepLink);
             }
-            
+
             SetupRouteDropdown();
             SwitchButtonInteractability(false);
         }
@@ -61,7 +61,7 @@ namespace TyrAds.Demo
             List<string> routes = _availableDeepLinkRoutes.Keys.ToList();
             routeDropdown.AddOptions(routes);
             routeDropdown.onValueChanged.AddListener(OnSelectDeepLinkRoute);
-            
+
             if (routeCampaignIdInput != null)
             {
                 routeCampaignIdInput.gameObject.SetActive(false);
@@ -70,8 +70,8 @@ namespace TyrAds.Demo
 
         private string GetCampaignId(string selectedRoute)
         {
-            return selectedRoute is TyradsDeepRoutes.Offer or TyradsDeepRoutes.Support && routeCampaignIdInput != null 
-                ? routeCampaignIdInput.text.Trim() 
+            return selectedRoute is TyradsDeepRoutes.Offer or TyradsDeepRoutes.Support && routeCampaignIdInput != null
+                ? routeCampaignIdInput.text.Trim()
                 : string.Empty;
         }
 
@@ -84,7 +84,7 @@ namespace TyrAds.Demo
 
             string routeKey = routeDropdown.options[index].text;
             bool isCampaignIdVisible = false;
-            
+
             if (_availableDeepLinkRoutes.TryGetValue(routeKey, out string selectedRoute))
             {
                 isCampaignIdVisible = selectedRoute is TyradsDeepRoutes.Offer or TyradsDeepRoutes.Support;
@@ -102,13 +102,13 @@ namespace TyrAds.Demo
 
             int selectedIndex = routeDropdown.value;
             string routeKey = routeDropdown.options[selectedIndex].text;
-            
+
             if (!_availableDeepLinkRoutes.TryGetValue(routeKey, out string selectedRoute))
             {
                 Debug.LogWarning($"Routing interrupted. Route '{routeKey}' is not find.");
                 return;
             }
-            
+
             string campaignId = GetCampaignId(selectedRoute);
             RouteClicked?.Invoke((selectedRoute, campaignId));
         }

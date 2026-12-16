@@ -22,11 +22,6 @@ extern "C" {
 /// @return true if initialization was successful, false otherwise
 bool tyrads_initialize(void);
 
-// MARK: - User selection status of the tracking permission
-/// Get selection status of the tracking permission as string
-/// @return unknown or selected state
-const char* tyrads_getTrackingPermissionStatusSelected(void);
-
 // MARK: - Advertising ID Management
 /// Start the asynchronous advertising ID fetch process
 void tyrads_fetchAdvertisingIdAsync(void);
@@ -63,10 +58,25 @@ void tyrads_registerLanguageChangeCallback(void (*callback)(const char*));
 /// @param languageCode The language code to send to Unity
 void tyrads_notifyLanguageChange(const char* languageCode);
 
+// MARK: - Native Log Forwarding
+/// Register the callback that receives native log lines. Called on the main thread.
+/// @param callback Receives one line as UTF-8 JSON: {"level","tag","message","timestampUtc"}
+void tyrads_registerNativeLogCallback(void (*callback)(const char*));
+
+/// Set which levels are forwarded to the log callback. Nothing is forwarded until this is called.
+/// @param levels TyrLogLevels flags from the Unity package (1 verbose, 2 debug, 4 info, 8 warning, 16 error); 0 forwards nothing
+void tyrads_setNativeLogLevels(int levels);
+
 // MARK: - App Tracking Transparency
 /// Check if app tracking permission is granted
 /// @return true if permission is granted, false otherwise
 bool tyrads_hasAppTrackingPermission(void);
+
+/// Request App Tracking Transparency permission during login.
+/// The prompt is shown only while the status is notDetermined and the app is active.
+/// @param callback Called once on the main thread with the resulting status:
+///                 "authorized", "denied", "restricted", "notDetermined" or "unknown"
+void tyrads_requestTrackingAuthorization(void (*callback)(const char*));
 
 #ifdef __cplusplus
 }

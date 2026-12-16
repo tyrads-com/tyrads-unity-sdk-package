@@ -6,7 +6,6 @@ namespace TyrAds.Demo
 {
     public class EngagementPanel : MonoBehaviour
     {
-        
         [SerializeField] private Toggle engagementInfoToggle;
         [SerializeField] private InputField engagementIdInput;
 
@@ -21,12 +20,12 @@ namespace TyrAds.Demo
             {
                 return null;
             }
-            
+
             if (int.TryParse(engagementIdInput.text, out int engagementId))
             {
-                return new TyradsEngagementInfo(engagementId: engagementId);
+                return new TyradsEngagementInfo(engagementId);
             }
-            
+
             Debug.LogWarning($"Invalid engagement ID: '{engagementIdInput.text}'. Must be a valid integer.");
             return null;
         }

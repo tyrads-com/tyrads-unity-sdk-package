@@ -386,14 +386,6 @@
             "vid": -6852688750308219000
         },
         {
-            "id": "_a6875933646625393563",
-            "key": [
-                "activeOffers.empty.noOffers"
-            ],
-            "value": "",
-            "vid": -6785365423021869000
-        },
-        {
             "id": "_a6875933646625393561",
             "key": [
                 "activeOffers.cta.startPlaying"
@@ -1758,16 +1750,16 @@
             "key": [
                 "offerDetails.description.speedRunPendingRewardTip"
             ],
-            "value": "Completa más rápido con recompensa de reembolso",
-            "vid": -6522094323341311000
+            "value": "Consejo: completa más rápido con <icon></icon> Recompensa de cashback",
+            "vid": -6405127741453637000
         },
         {
             "id": "_a6522140552690251681",
             "key": [
                 "offerDetails.description.speedRunApprovedRewardTip"
             ],
-            "value": "¡Impulsado por recompensa de reembolso!",
-            "vid": -6522092527506788000
+            "value": "<icon></icon> ¡Impulsado por la Recompensa de cashback!",
+            "vid": -6405121937342206000
         },
         {
             "id": "_a6522140442833041294",
@@ -1784,6 +1776,326 @@
             ],
             "value": "Oferta suspendida",
             "vid": -6522089300444166000
+        },
+        {
+            "id": "_a6485038252285086212",
+            "key": [
+                "shared.button.okay"
+            ],
+            "value": "Aceptar",
+            "vid": -6484991638200957000
+        },
+        {
+            "id": "_a6485037888420825594",
+            "key": [
+                "shared.label.goal"
+            ],
+            "value": "Objetivo",
+            "vid": -6484993667638870000
+        },
+        {
+            "id": "_a6485037667701016009",
+            "key": [
+                "shared.toast.fileDeleted"
+            ],
+            "value": "Archivo eliminado.",
+            "vid": -6484997296551935000
+        },
+        {
+            "id": "_a6485037486238647740",
+            "key": [
+                "support.button.changeFile"
+            ],
+            "value": "Cambiar archivo",
+            "vid": -6484998896694445000
+        },
+        {
+            "id": "_a6485037395707546095",
+            "key": [
+                "support.button.example"
+            ],
+            "value": "Ejemplo",
+            "vid": -6485000349802677000
+        },
+        {
+            "id": "_a6485036881250994642",
+            "key": [
+                "support.description.screenshots"
+            ],
+            "value": "Asegúrate de que tu captura de pantalla sea correcta",
+            "vid": -6485002310523600000
+        },
+        {
+            "id": "_a6485036802733623754",
+            "key": [
+                "support.input.gamePlayerID"
+            ],
+            "value": "Ingresa el ID de jugador",
+            "vid": -6485004376268652000
+        },
+        {
+            "id": "_a6485036732807431560",
+            "key": [
+                "support.input.orderID"
+            ],
+            "value": "Ingresa el ID de pedido",
+            "vid": -6485006180557569000
+        },
+        {
+            "id": "_a6485036625633331644",
+            "key": [
+                "support.modal.deleteFile.cancelButton"
+            ],
+            "value": "No",
+            "vid": -6485007825530044000
+        },
+        {
+            "id": "_a6485036539130005943",
+            "key": [
+                "support.modal.deleteFile.okButton"
+            ],
+            "value": "Sí, eliminar archivo",
+            "vid": -6485009380979294000
+        },
+        {
+            "id": "_a6485036447794842029",
+            "key": [
+                "support.modal.deleteFile.subtitle"
+            ],
+            "value": "¿Estás seguro de que quieres eliminar este archivo?",
+            "vid": -6485010958775796000
+        },
+        {
+            "id": "_a6485036355655615859",
+            "key": [
+                "support.modal.deleteFile.title"
+            ],
+            "value": "¿Eliminar archivo?",
+            "vid": -6485013082100253000
+        },
+        {
+            "id": "_a6485036232643824032",
+            "key": [
+                "support.modal.gamePlayerID.subtitleV2"
+            ],
+            "value": "Tu ID de jugador normalmente se encuentra en tu perfil del juego, la página de tu cuenta o el menú de configuración. Asegúrate de ingresar el ID correctamente",
+            "vid": -6485014989401276000
+        },
+        {
+            "id": "_a6485036032525191574",
+            "key": [
+                "support.modal.orderID.subtitle"
+            ],
+            "value": "Tu ID de pedido normalmente se encuentra en el recibo de compra, en el historial de transacciones o en tu bandeja de entrada de correo electrónico tras completar un pago.",
+            "vid": -6485023375727576000
+        },
+        {
+            "id": "_a6485035946894281105",
+            "key": [
+                "support.modal.screenshotExample.title"
+            ],
+            "value": "Ejemplo de captura de pantalla",
+            "vid": -6485026155846485000
+        },
+        {
+            "id": "_a6485035815562234250",
+            "key": [
+                "support.page.titleV2"
+            ],
+            "value": "Ticket de soporte",
+            "vid": -6485028024021797000
+        },
+        {
+            "id": "_a6485035720871627140",
+            "key": [
+                "support.status.haveCompletedThisLevelV2"
+            ],
+            "value": "Nivel completado",
+            "vid": -6485029947094648000
+        },
+        {
+            "id": "_a6485035644837284223",
+            "key": [
+                "support.subtitle.selectTaskV2"
+            ],
+            "value": "Elige una tarea que creas haber completado pero por la que no recibiste la recompensa.",
+            "vid": -6485033222611191000
+        },
+        {
+            "id": "_a6484961366196467664",
+            "key": [
+                "activeOffers.empty.noOffers"
+            ],
+            "value": "Aún no hay ofertas disponibles. ¡Empieza a jugar para ganar recompensas!",
+            "vid": -6484955561884954000
+        },
+        {
+            "id": "_a6453762799189907360",
+            "key": [
+                "offerDetails.description.ltoTip"
+            ],
+            "value": "¡Estas ofertas son solo para ti!",
+            "vid": -6453721419193271000
+        },
+        {
+            "id": "_a6453762208162142088",
+            "key": [
+                "shared.section.miniChallenges"
+            ],
+            "value": "Minidesafíos",
+            "vid": -6453727872113199000
+        },
+        {
+            "id": "_a6453761768397756251",
+            "key": [
+                "offers.modal.miniChallenges.title"
+            ],
+            "value": "Minidesafíos - Reclama antes de que se acabe el tiempo",
+            "vid": -6453725939914786000
+        },
+        {
+            "id": "_a6422405885864776177",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseAge"
+            ],
+            "value": "Selecciona tu edad",
+            "vid": -6420380691946830000
+        },
+        {
+            "id": "_a6422405737218642411",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseGender"
+            ],
+            "value": "Selecciona tu género",
+            "vid": -6420375979495291000
+        },
+        {
+            "id": "_a6422405607161663964",
+            "key": [
+                "experiments.onboardingCopy.treatment.title"
+            ],
+            "value": "Personalicemos tus recomendaciones de ofertas.",
+            "vid": -6420380898172369000
+        },
+        {
+            "id": "_a6421555592397428026",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expired"
+            ],
+            "value": "Lo sentimos, esta oferta ya no está disponible. Puedes explorar otras ofertas para seguir ganando recompensas.",
+            "vid": -6420376143779156000
+        },
+        {
+            "id": "_a6421555379393893685",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expiring"
+            ],
+            "value": "Esta oferta dejará de estar disponible en breve. Intenta completar las tareas antes de que termine la oferta.",
+            "vid": -6420376994114206000
+        },
+        {
+            "id": "_a6421554721190155565",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.oldUser"
+            ],
+            "value": "Ya has jugado a esta aplicación, por lo que no podrás ganar recompensas. Elige una nueva oferta.",
+            "vid": -6420377319861998000
+        },
+        {
+            "id": "_a6421554495100392743",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.overcap"
+            ],
+            "value": "Lo sentimos, esta oferta ya no está disponible. Puedes explorar otras ofertas para seguir ganando recompensas.",
+            "vid": -6420376213303939000
+        },
+        {
+            "id": "_a6421554377391445280",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.retry"
+            ],
+            "value": "La configuración anterior no se realizó correctamente. Vuelva a intentarlo e inicie la aplicación inmediatamente después de obtenerla.",
+            "vid": -6420376455365612000
+        },
+        {
+            "id": "_a6412236652873586389",
+            "key": [
+                "shared.time.label.countdown"
+            ],
+            "value": "Quedan {time}",
+            "vid": -6412208713507345000
+        },
+        {
+            "id": "_a6400526740356620130",
+            "key": [
+                "tryReward.offers.label.allDeals"
+            ],
+            "value": "Todas las ofertas",
+            "vid": -6400522801804501000
+        },
+        {
+            "id": "_a6400526558894251867",
+            "key": [
+                "tryReward.offers.label.deals"
+            ],
+            "value": "Ofertas",
+            "vid": -6400507597351837000
+        },
+        {
+            "id": "_a6400526424475197270",
+            "key": [
+                "tryReward.offers.label.games"
+            ],
+            "value": "Juegos",
+            "vid": -6400506161759018000
+        },
+        {
+            "id": "_a6400526270661680969",
+            "key": [
+                "tryReward.offers.section.topEarnings"
+            ],
+            "value": "Mejores ganancias",
+            "vid": -6400504655567674000
+        },
+        {
+            "id": "_a6400526122216873796",
+            "key": [
+                "tryReward.offers.section.exploreDeals"
+            ],
+            "value": "Explorar más ofertas",
+            "vid": -6400503142261521000
+        },
+        {
+            "id": "_a6400525958941007679",
+            "key": [
+                "tryReward.offers.empty.title"
+            ],
+            "value": "Aún no hay ofertas disponibles",
+            "vid": -6400501353073367000
+        },
+        {
+            "id": "_a6400525813985861424",
+            "key": [
+                "tryReward.offers.empty.subtitle"
+            ],
+            "value": "Inténtalo de nuevo más tarde",
+            "vid": -6400499132238462000
+        },
+        {
+            "id": "_a6400525662051393308",
+            "key": [
+                "tryReward.shared.cta.continueMyOffers"
+            ],
+            "value": "Continuar mis ofertas",
+            "vid": -6400497577661627000
+        },
+        {
+            "id": "_a6400525482065420040",
+            "key": [
+                "tryReward.shared.cta.playAndEarn"
+            ],
+            "value": "Juega y gana <b>{amount}</b>",
+            "vid": -6400495556007098000
         }
     ],
     "message": "OK"

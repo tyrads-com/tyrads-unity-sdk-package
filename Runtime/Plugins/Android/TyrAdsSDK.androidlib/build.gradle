@@ -1,0 +1,44 @@
+// TyrAds SDK - Unity Android library subproject that brings the SDK's Android dependencies.
+//
+// Unity links every .androidlib into the generated Gradle project, so these libraries reach the build
+// with or without External Dependency Manager for Unity (EDM4U). When EDM4U is installed it also adds them
+// from Packages/com.tyrads.unity-sdk/Editor/TyrAdsDependencies.xml; Gradle keeps one copy of each library.
+// The SDK's permissions are not declared here: they come from the manifest inside AndroidTyrSDKPlugin-release.aar,
+// which Android's manifest merger adds to the app's manifest.
+//
+// Keep in lockstep (EditMode tests check both):
+//   - the dependencies below and TyrAdsDependencies.xml;
+//   - AndroidManifest.xml and legacy/AndroidManifest.xml.
+// Written for every Android Gradle Plugin Unity ships, from 4.0.1 (early Unity 2021.3) to 9.x (Unity 6).
+
+apply plugin: 'com.android.library'
+
+evaluationDependsOn(':unityLibrary')
+
+def unityLibrary = project(':unityLibrary').extensions.getByName('android')
+def supportsNamespace = project.android.hasProperty('namespace')
+
+android {
+    if (supportsNamespace) {
+        namespace 'com.tyrads.sdk.androidlib'
+    }
+
+    compileSdkVersion unityLibrary.compileSdkVersion
+    buildToolsVersion unityLibrary.buildToolsVersion
+
+    defaultConfig {
+        minSdkVersion 21
+    }
+
+    sourceSets {
+        main {
+            // AGP 8+ rejects a package attribute in the manifest; AGP 4.0 requires one. Both files must declare the same permissions.
+            manifest.srcFile supportsNamespace ? 'AndroidManifest.xml' : 'legacy/AndroidManifest.xml'
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.6.0'
+    implementation 'com.google.android.play:integrity:1.4.0'
+}

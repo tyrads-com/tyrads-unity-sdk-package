@@ -43,8 +43,7 @@ namespace TyrAds.Demo
                 sub2: GetInput(sub2Input),
                 sub3: GetInput(sub3Input),
                 sub4: GetInput(sub4Input),
-                sub5: GetInput(sub5Input)
-            );
+                sub5: GetInput(sub5Input));
         }
 
         private string GetInput(InputField input)

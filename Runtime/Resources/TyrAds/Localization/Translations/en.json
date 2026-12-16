@@ -799,7 +799,7 @@
                 "shared.subtitle.previouslyDownloaded"
             ],
             "value": "",
-            "vid": -6728783622109094000
+            "vid": -6421178653989271000
         },
         {
             "id": "_a6875933646625393457",
@@ -807,7 +807,7 @@
                 "shared.subtitle.temporarilyUnavailable"
             ],
             "value": "",
-            "vid": -6728784963883721000
+            "vid": -6421178647948100000
         },
         {
             "id": "_a6875933646625393455",
@@ -815,7 +815,7 @@
                 "shared.subtitle.unavailable"
             ],
             "value": "",
-            "vid": -6728782687822067000
+            "vid": -6421178216370995000
         },
         {
             "id": "_a6875933646625393453",
@@ -1790,8 +1790,8 @@
             "key": [
                 "shared.section.cashback"
             ],
-            "value": "Cashback",
-            "vid": -6522142536094045000
+            "value": "Cashback Reward",
+            "vid": -6453749722690893000
         },
         {
             "id": "_a6522142413284824202",
@@ -1854,8 +1854,8 @@
             "key": [
                 "offerDetails.description.overallEarning"
             ],
-            "value": "This is the maximum potential earning you can receive. The value changes dynamically during special events like Limited Time Offers and Speed Run Challenges, etc.",
-            "vid": -6522141352560802000
+            "value": "This is the maximum potential earning you can receive. The value changes dynamically during special events like Mini Challenges and Speed Run Challenges, etc.",
+            "vid": -6454037308132332000
         },
         {
             "id": "_a6522141285654582329",
@@ -1878,16 +1878,16 @@
             "key": [
                 "offerDetails.description.speedRunPendingRewardTip"
             ],
-            "value": "Complete Faster with Cashback Reward",
-            "vid": -6522140680331311000
+            "value": "Tip: Complete Faster with <icon></icon> Cashback Reward",
+            "vid": -6405138688988510000
         },
         {
             "id": "_a6522140552690251681",
             "key": [
                 "offerDetails.description.speedRunApprovedRewardTip"
             ],
-            "value": "Boosted by Cashback Reward!",
-            "vid": -6522140552690252000
+            "value": "<icon></icon>Boosted by Cashback Reward!",
+            "vid": -6405127002785150000
         },
         {
             "id": "_a6522140442833041294",
@@ -2128,6 +2128,182 @@
             ],
             "value": "All",
             "vid": -6469993018892530000
+        },
+        {
+            "id": "_a6453762799189907360",
+            "key": [
+                "offerDetails.description.ltoTip"
+            ],
+            "value": "These Offers are Only for You!",
+            "vid": -6453762799189907000
+        },
+        {
+            "id": "_a6453762208162142088",
+            "key": [
+                "shared.section.miniChallenges"
+            ],
+            "value": "Mini Challenges",
+            "vid": -6453761978582718000
+        },
+        {
+            "id": "_a6453761768397756251",
+            "key": [
+                "offers.modal.miniChallenges.title"
+            ],
+            "value": "Mini Challenges - Claim Before Time Runs Out",
+            "vid": -6453761768397756000
+        },
+        {
+            "id": "_a6422680518488832410",
+            "key": [
+                "test.welcome"
+            ],
+            "value": "welcome, don't forget to play and earn your reward now!",
+            "vid": -6422680518488832000
+        },
+        {
+            "id": "_a6422405885864776177",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseAge"
+            ],
+            "value": "Select your age",
+            "vid": -6422405885864776000
+        },
+        {
+            "id": "_a6422405737218642411",
+            "key": [
+                "experiments.onboardingCopy.treatment.chooseGender"
+            ],
+            "value": "Select your gender",
+            "vid": -6422405737218642000
+        },
+        {
+            "id": "_a6422405607161663964",
+            "key": [
+                "experiments.onboardingCopy.treatment.title"
+            ],
+            "value": "Let's personalize your offer recommendations.",
+            "vid": -6422405607161663000
+        },
+        {
+            "id": "_a6421555592397428026",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expired"
+            ],
+            "value": "Sorry, this offer is no longer available. You can explore other offer to keep earning rewards.",
+            "vid": -6421555592397428000
+        },
+        {
+            "id": "_a6421555379393893685",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.expiring"
+            ],
+            "value": "This offer will no longer be available soon. Try to complete the tasks before the offer ends.",
+            "vid": -6421551836180092000
+        },
+        {
+            "id": "_a6421554721190155565",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.oldUser"
+            ],
+            "value": "You've previously played this app, you won't be able to earn rewards. Please choose a new offers.",
+            "vid": -6421554721190155000
+        },
+        {
+            "id": "_a6421554495100392743",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.overcap"
+            ],
+            "value": "Sorry, this offer is no longer available. You can explore other offer to keep earning rewards.",
+            "vid": -6421315940941059000
+        },
+        {
+            "id": "_a6421554377391445280",
+            "key": [
+                "experiments.campaignStatusCopy.treatment.retry"
+            ],
+            "value": "The previous setup wasn't successful. Please retry and launch the app right after getting it.",
+            "vid": -6421554377391445000
+        },
+        {
+            "id": "_a6412236652873586389",
+            "key": [
+                "shared.time.label.countdown"
+            ],
+            "value": "{time} left",
+            "vid": -6412236652873587000
+        },
+        {
+            "id": "_a6400526740356620130",
+            "key": [
+                "tryReward.offers.label.allDeals"
+            ],
+            "value": "All Deals",
+            "vid": -6400526740356620000
+        },
+        {
+            "id": "_a6400526558894251867",
+            "key": [
+                "tryReward.offers.label.deals"
+            ],
+            "value": "Deals",
+            "vid": -6400526558894252000
+        },
+        {
+            "id": "_a6400526424475197270",
+            "key": [
+                "tryReward.offers.label.games"
+            ],
+            "value": "Games",
+            "vid": -6400526424475197000
+        },
+        {
+            "id": "_a6400526270661680969",
+            "key": [
+                "tryReward.offers.section.topEarnings"
+            ],
+            "value": "Top Earnings",
+            "vid": -6400526270661681000
+        },
+        {
+            "id": "_a6400526122216873796",
+            "key": [
+                "tryReward.offers.section.exploreDeals"
+            ],
+            "value": "Explore Another Deals",
+            "vid": -6400526122216874000
+        },
+        {
+            "id": "_a6400525958941007679",
+            "key": [
+                "tryReward.offers.empty.title"
+            ],
+            "value": "No offer available yet",
+            "vid": -6400525958941008000
+        },
+        {
+            "id": "_a6400525813985861424",
+            "key": [
+                "tryReward.offers.empty.subtitle"
+            ],
+            "value": "Please try to go back again later",
+            "vid": -6400525813985862000
+        },
+        {
+            "id": "_a6400525662051393308",
+            "key": [
+                "tryReward.shared.cta.continueMyOffers"
+            ],
+            "value": "Continue My Offers",
+            "vid": -6400525662051394000
+        },
+        {
+            "id": "_a6400525482065420040",
+            "key": [
+                "tryReward.shared.cta.playAndEarn"
+            ],
+            "value": "Play and Earn <b>{amount}</b>",
+            "vid": -6400524927813313000
         }
     ],
     "message": "OK"
