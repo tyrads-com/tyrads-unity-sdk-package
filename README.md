@@ -909,9 +909,6 @@ The SDK talks to these domains:
 
 ### Apple Privacy Manifest
 
-The iOS framework (`iOSTyrSdkPlugin.framework`) includes a privacy manifest (`PrivacyInfo.xcprivacy`).
-Xcode adds it to your app's privacy report automatically, so you don't need to copy it into your own manifest.
-
 **Required reason APIs**
 
 The SDK does not use any of Apple's required reason APIs.

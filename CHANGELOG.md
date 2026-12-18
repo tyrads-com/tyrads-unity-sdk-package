@@ -12,8 +12,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - MMP attribution support for AppsFlyer and Adjust, so installs can be attributed to their media source.
-- Apple privacy manifest (`PrivacyInfo.xcprivacy`) in the iOS framework. It declares the data the SDK collects and that
-  the IDFA is used for tracking. The SDK uses no required reason APIs.
 - `TyrSDKLogs.LogReceived` event that delivers SDK log entries (`TyrLogEntry`) from both C# and the native plugins,
   so host apps can forward them to crash reporters, files or support tools. Handlers run on the main thread and are
   isolated from each other.
